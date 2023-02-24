@@ -1,5 +1,7 @@
 ***
+​​​​Download the Technical Report (pdf): _-- Available when approved ---_
 
+**Purpose:** This technical report was created to address the evolving alignment of voltage limits and definitions in codes and standards.  This can be used for guidance when addressing voltage levels used in ULSE standards.
 ***
 
 # **Voltage Limits and Definitions Technical Report -**  **Draft**
@@ -48,7 +50,7 @@ _**Canada: Canadian Electrical Code (2024)**_
 >**CE Code Voltage Limits  
 >\> 1000 V AC and 1500 V DC: High Voltage (HV)  
 >≤ 1000 V AC and 1500 V DC: Low Voltage (LV)  
->≤ 30 V AC and 60 V DC: Extra- Low Voltage (ELV)**  
+>≤ 30 V AC and 60 V DC: Extra-Low Voltage (ELV)**  
 
 The proposed 2024 Canadian Electrical Code (CSA C22.1 CE Code, Part 1) defines voltage limits for HV, LV, and ELV. The limits for HV and LV are the same as IEC voltage definitions, while the limit for ELV is less than or equal to 30 V ac and 60 V dc aligning with North American Class 2 limited power levels.  
 
@@ -65,7 +67,7 @@ NEC Article 100 Definitions include low-voltage definitions specific to equipmen
 - " **Low-Voltage Contact Limit**" is specific to Article 680 Swimming Pools, Fountains, and Similar Installations with a limit of ≤ 15 volts ac or 30 volts dc.  
 - " **Low-Voltage Suspended Ceiling Power Distribution System**" is specific to Article 393 Low-Voltage Suspended Ceiling Power Distribution Systems with a limit of ≤ 30 volts ac or 60 volts dc.  
 
-**Summary**
+**Summary**  
 Industry-accepted voltage limits are becoming more uniform across codes and standards. When using terms such as HV, LV, and ELV within the UL standards portfolio, they should comply with applicable industry-accepted definitions. Defining these terms with lower voltage limits for specific applications within a code or standard may be necessary.
 
 Contact Dave Mercier, UL Standards & Engagement Engineering Team, if additional information is needed.
