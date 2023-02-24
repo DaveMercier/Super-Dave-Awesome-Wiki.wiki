@@ -1,10 +1,16 @@
 <!-- -->
 <!-- -->
-​​​​Download the pdf document here: ​​​​​[Codes and Standards Relationship](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/Codes%20and%20Standards%20Relationship%20Ver%201.1.pdf?csf=1&web=1&e=Bfbvhq)
+***
+_**​​​​Download the pdf document here:**_ ​​​​​[Codes and Standards Relationship](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/Codes%20and%20Standards%20Relationship%20Ver%201.1.pdf?csf=1&web=1&e=Bfbvhq)
+
+_**Purpose:**_ This document was developed in response to a stakeholder's question **"What comes first, a change in a building/electrical code or a change in a standard?** The simple answer is "it depends." A change can originate in a code or a standard depending on the type of change and the "will" of the technical committees. 
+***
+
 
 # The Relationship Between Codes and Standards  
 The following provides an overview of the relationship between codes and standards in Canada, Mexico, and the United 
-States. Developed by UL Standards C&S Task Force (2022): Task Group: Laura Werner, Randi Myers, and Dave Mercier.  
+States.  
+Developed by UL Standards C&S Task Force (2022): Task Group: Laura Werner, Randi Myers, and Dave Mercier.  
 ## Introduction  
 Codes include minimum installation requirements and will typically rely on referenced standards for specific 
 product details not included in the code. These referenced safety standards then can be used to certify a 
@@ -39,6 +45,17 @@ AHJ as "an organization, office, or individual responsible for enforcing the req
 or for approving equipment, materials, an installation, or a procedure."  
 ## Conclusion  
 Codes establish a means for regulation for safe buildings and equipment installations. A code cannot readily 
-address the precise details for construction methods and materials, resulting in the complementary need for 
+address the precise details of construction methods and materials, resulting in the complementary need for 
 standards. With a basic understanding of the relationship between codes and standards, a stakeholder can
 better understand if a proposal should be submitted to a code or standard to address a specific safety issue. 
+
+***
+
+### References:
+
+* [NFPA About Codes and Standards](https://www.nfpa.org/News-and-Research/Publications-and-media/Press-Room/Reporters-Guide-to-Fire-and-NFPA/About-codes-and-standards)
+* [NFPA Fact Sheet Referenced Standards](https://www.nfpa.org/-/media/Files/Code-or-topic-fact-sheets/ReferencedStandardsFactSheet.ashx) 
+* [CODES AND STANDARDS: American Society for Nondestructive Testing](https://www.asnt.org/MajorSiteSections/Standards) 
+* [Building Codes and Standards 101: Rockwool](https://www.rockwool.com/north-america/advice-and-inspiration/blog/building-codes-and-standards/)
+* [US Building Code – ICC Standards Guide ](https://www.iccsafe.org/products-and-services/codes-standards-guidelines/)
+* ["Engineering Progress, The Inspiring Story of Underwriters Laboratories"](https://www.ul.com/about/download-engineering-progress-ebook#:~:text=%E2%80%9CEngineering%20Progress%20%E2%80%93%20The%20Revolution%20and,organization's%20fascinating%20and%20inspirational%20story.)_****_
