@@ -18,10 +18,29 @@ Electrical fires are simply defined as fires caused by electrical circuits or eq
 ## Arc Flash  
 Arc flash occurs when a violent flashover of electric current leaves its intended path and travels through the air from one point to another, or to ground. It is commonly caused by conductor-to-conductor contact with an exposed voltage source, such as; dust, dropping tools, accidental touching, condensation, material failure, corrosion, and faulty installation.  
 * The risks of being exposed to and harmed by an arc flash are highest in the workplace.  OSHA and NFPA 70E address these risks.  For more information on OSHA and NFPA 70 E see 
-[​​​​​​​](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/OSHA-NEC-UL%20-%20ULSE%20-%202023-02-17.pdf?csf=1&web=1&e=z4nKFQ)[Electrical Workplace Safety: OSHA-NEC-UL (pdf)](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/OSHA-NEC-UL%20-%20ULSE%20-%202023-02-17.pdf?csf=1&web=1&e=z4nKFQ)
+  * [Electrical Workplace Safety: OSHA-NEC-UL (pdf)](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/OSHA-NEC-UL%20-%20ULSE%20-%202023-02-17.pdf?csf=1&web=1&e=z4nKFQ)
 
 ## RF Exposure  
 Radiofrequency (RF) and microwave (MW) radiation are electromagnetic radiation in the frequency ranges; 3 kilohertz (kHz) - 300 Megahertz (MHz), and 300 MHz - 300 gigahertz (GHz), respectively. Prolonged proximity exposure to high-power RF can potentially cause; heating of biological tissue, raising of body temperature, and tissue damage. Commonly identified sources of high-power RF energy are; medical devices, amateur radio equipment, cellular base stations, handheld phones, heating and sealing devices, microwave ovens, radio broadcast antennae, and traffic radar devices. Research is ongoing into the potential long-term biological effects of RF exposure.  
 * For information on RF exposure federal requirements see 
   * [47 CFR 2.](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-J/subject-group-ECFR52efa600149ef42/section-2.1091)[1091](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-J/subject-group-ECFR52efa600149ef42/section-2.1091) Radiofrequency radiation exposure evaluation: mobile devices.
   * [47 CFR 2.](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-J/subject-group-ECFR52efa600149ef42/section-2.1093)[1093](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-J/subject-group-ECFR52efa600149ef42/section-2.1093) Radiofrequency radiation exposure evaluation: portable devices.
+
+# Variables
+## Electrical Power Levels
+Electrical voltage levels for alternating current (ac) and direct current (dc) can be broken down into categories such as those provided by the IEC. 
+* High Voltage (HV): >1,000 V ac, >1,500 V dc 
+* Low Voltage (LV): ≤1,000 V ac, ≤1,500 V dc 
+* Extra-Low Voltage (ELV):  ≤50 V ac, ≤120 V dc 
+
+## Physical Environment
+Electrical safety hazards can vary greatly depending on the installation and use environment. Examples of items impacting electrical safety are the different densities of electrical equipment, voltage exposures, and water. Consideration should also be given to the activities of individuals exposed to electrical hazards where they work, live, and play.  
+
+## Impacted Person
+Safety precautions range because of the characteristics of the at-risk individual(s). Health, gender, and age are the general considerations made when evaluating safety, and the worst-case scenario is often selected based on the other risk factors present.
+
+# Electrical Safety System
+Safety is a circular system where all concerned parties need to be involved in maintaining current standards, as well as being prepared for new and evolving technologies on the horizon. This four-pronged approach not only engages the standards professional and the industry stakeholders but also includes the user and education applications to increase the rigor of UL Standards & Engagement standards.  
+* For information on the electrical safety system see
+  * [US Electrical Safety System](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/US%20Electrical%20Safety%20System%20-%202023-02-17.pdf?csf=1&web=1&e=OqF55a) - An Overview of Safety System (pdf)
+![image](https://user-images.githubusercontent.com/126216313/221185514-49e53b45-399b-4fe6-ba80-c7c8762ece4b.png)
