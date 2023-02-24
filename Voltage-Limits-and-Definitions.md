@@ -4,7 +4,7 @@
 **Purpose:** This technical report was created to address the evolving alignment of voltage limits and definitions in codes and standards.  This can be used for guidance when addressing voltage levels used in ULSE standards.
 ***
 ****Contents****
-  * [**Introduction**](#--introduction--)
+  * [**Introduction**](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions#introduction)
   * [**Recommended Approach**](#--recommended-approach--)
   * [**IEC 61140 Voltage Limits**](#--iec-61140-voltage-limits--)
   * [**Canadian and United States Defined Voltage Limits**](#--canadian-and-united-states-defined-voltage-limits--)
