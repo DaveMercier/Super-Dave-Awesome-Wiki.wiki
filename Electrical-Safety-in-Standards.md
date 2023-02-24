@@ -1,7 +1,7 @@
 # What is Electrical Safety?
 Electrical safety assesses the electrical hazards that may result in loss, injuries, and fatalities due to shock, fire, arc flash, and RF exposure. Addressing these hazards facilitates maintaining current safety standards and preparing for new and evolving technologies.
 
-[**Risks**](https://ul.sharepoint.com/sites/Standards2/SitePages/Electrical-Basics-for-Standards.aspx#risks)     -     [**Variables**](https://ul.sharepoint.com/sites/Standards2/SitePages/Electrical-Basics-for-Standards.aspx#variables-risk-factors)     -     [**Electrical Safety System**](https://ul.sharepoint.com/sites/Standards2/SitePages/Electrical-Basics-for-Standards.aspx#electrical-safety-system)
+[**Risks**](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards#risks)     -     [**Variables**](https://ul.sharepoint.com/sites/Standards2/SitePages/Electrical-Basics-for-Standards.aspx#variables-risk-factors)     -     [**Electrical Safety System**](https://ul.sharepoint.com/sites/Standards2/SitePages/Electrical-Basics-for-Standards.aspx#electrical-safety-system)
 
 ***
 # Risks  
