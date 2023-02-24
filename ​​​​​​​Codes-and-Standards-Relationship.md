@@ -6,6 +6,17 @@ _**​​​​Download the pdf document:**_ ​​​​​[Codes and Standards
 
 _**Purpose:**_ This document was developed in response to a stakeholder's question **"What comes first, a change in a building/electrical code or a change in a standard?** The simple answer is "it depends." A change can originate in a code or a standard depending on the type of change and the "will" of the technical committees. 
 ***
+**Contents**
+  * [Introduction](#introduction)
+  * [Stakeholders](#stakeholders)
+  * [Codes](#codes)
+  * [Enforcement](#enforcement)
+  * [Conclusion](#conclusion)
+  * [References](#references)
+
+<!--<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>-->
+
+***
 
 
 # The Relationship Between Codes and Standards  
@@ -52,7 +63,7 @@ better understand if a proposal should be submitted to a code or standard to add
 
 ***
 
-### References:
+### References
 
 * [NFPA About Codes and Standards](https://www.nfpa.org/News-and-Research/Publications-and-media/Press-Room/Reporters-Guide-to-Fire-and-NFPA/About-codes-and-standards)
 * [NFPA Fact Sheet Referenced Standards](https://www.nfpa.org/-/media/Files/Code-or-topic-fact-sheets/ReferencedStandardsFactSheet.ashx) 
