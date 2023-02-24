@@ -1,5 +1,8 @@
-# UL STANDARDS & ENGAGEMENT ENGINEERING TEAM  
-## Meet the Engineering Team  
+# THE ENGINEERING VAULT
+_**UL Standards & Engagement Engineering Team**_   
+### Our team's most treasured technical resources  
+The Engineering Vault, where we keep our team's most treasured technical resources in a secure area for your use.  As the team develops new content, including articles, tech talks, and materials that support UL Standards & Engagement initiatives, we will share this information via The Engineering Vault for your availability.
+
 The Engineering Team's focus is Rigor within the standards development process. Our ambition is to use safety science in action by applying data analytics, engineering, and scientific knowledge to improve safety, guided by our North Star (saving lives, reducing injury, decreasing damage, and preventing further environmental degradation).
 
 
