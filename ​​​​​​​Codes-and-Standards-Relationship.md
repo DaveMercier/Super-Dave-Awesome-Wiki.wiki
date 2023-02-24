@@ -58,4 +58,4 @@ better understand if a proposal should be submitted to a code or standard to add
 * [CODES AND STANDARDS: American Society for Nondestructive Testing](https://www.asnt.org/MajorSiteSections/Standards) 
 * [Building Codes and Standards 101: Rockwool](https://www.rockwool.com/north-america/advice-and-inspiration/blog/building-codes-and-standards/)
 * [US Building Code – ICC Standards Guide ](https://www.iccsafe.org/products-and-services/codes-standards-guidelines/)
-* ["Engineering Progress, The Inspiring Story of Underwriters Laboratories"](https://www.ul.com/about/download-engineering-progress-ebook#:~:text=%E2%80%9CEngineering%20Progress%20%E2%80%93%20The%20Revolution%20and,organization's%20fascinating%20and%20inspirational%20story.)_****_
+* ["Engineering Progress, The Inspiring Story of Underwriters Laboratories"](https://www.ul.com/about/download-engineering-progress-ebook#:~:text=%E2%80%9CEngineering%20Progress%20%E2%80%93%20The%20Revolution%20and,organization's%20fascinating%20and%20inspirational%20story.)
