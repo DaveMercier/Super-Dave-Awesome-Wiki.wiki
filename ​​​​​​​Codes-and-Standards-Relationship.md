@@ -1,7 +1,7 @@
 <!-- -->
 <!-- -->
 ***
-_**​​​​Download the pdf document:**_ ​​​​​[Codes and Standards Relationship](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/Codes%20and%20Standards%20Relationship%20Ver%201.1.pdf?csf=1&web=1&e=Bfbvhq)
+_**​​​​Download**_ the pdf document: ​​​​​[Codes and Standards Relationship](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/Codes%20and%20Standards%20Relationship%20Ver%201.1.pdf?csf=1&web=1&e=Bfbvhq)
 / View via [Horizons Newsletter Link](https://ul.sharepoint.com/sites/HorizonsNewsletter/SitePages/The-Relationship-Between-Codes-and-Standards.aspx)
 
 _**Purpose:**_ This document was developed in response to a stakeholder's question **"What comes first, a change in a building/electrical code or a change in a standard?** The simple answer is "it depends." A change can originate in a code or a standard depending on the type of change and the "will" of the technical committees. 
