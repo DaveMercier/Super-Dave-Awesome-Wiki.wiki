@@ -1,3 +1,22 @@
+***
+### What is Electrical Safety?
+
+**Contents**
+- [What is Electrical Safety?](#what-is-electrical-safety-)
+- [Risks](#risks)
+  * [Shock](#shock)
+  * [Fire](#fire)
+  * [Arc Flash](#arc-flash)
+  * [RF Exposure](#rf-exposure)
+- [Variables](#variables)
+  * [Electrical Power Levels](#electrical-power-levels)
+  * [Physical Environment](#physical-environment)
+  * [Impacted Person](#impacted-person)
+- [Electrical Safety System](#electrical-safety-system)
+
+<!--<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>-->
+***
+
 # What is Electrical Safety?
 Electrical safety assesses the electrical hazards that may result in loss, injuries, and fatalities due to shock, fire, arc flash, and RF exposure. Addressing these hazards facilitates maintaining current safety standards and preparing for new and evolving technologies.
 
