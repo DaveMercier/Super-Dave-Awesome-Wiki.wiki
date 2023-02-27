@@ -29,6 +29,10 @@ For ELV limits, technical committees should carefully consider if a lower value 
 
 >_Style Note: Based on standard grammar rules, comparative and superlative adjectives in compound words should have a hyphen when they come before a noun. Example: Low voltage is a term used to describe items such as low-voltage wiring._
 
+<details>
+  <summary><h2>IEC 61140 Voltage Limits</h2></summary>  
+
+<p>
 
 ## **IEC 61140 Voltage Limits**
 The following definitions and limits are extracted from IEC 61140:2016.  
@@ -48,7 +52,13 @@ The following definitions and limits are extracted from IEC 61140:2016.
 **IEC** : IEC 61140:2016 Protection Against Electric Shock – Common Aspects for Installations and Equipment  
 **CE Code** : CSA C22.1 Canadian Electrical Code, Part I
 
+</p>
+</details>
 
+<details>
+  <summary><h2>Canadian and United States Defined Voltage Limits</h2></summary>  
+
+<p>
 
 ## **Canadian and United States Defined Voltage Limits**
 
@@ -74,6 +84,9 @@ NEC Article 100 Definitions include low-voltage definitions specific to equipmen
 - " **Low Voltage**" is specific to Article 551 Recreational Vehicles and Recreational Vehicle Parks with a limit of 24 volts or less.  
 - " **Low-Voltage Contact Limit**" is specific to Article 680 Swimming Pools, Fountains, and Similar Installations with a limit of ≤ 15 volts ac or 30 volts dc.  
 - " **Low-Voltage Suspended Ceiling Power Distribution System**" is specific to Article 393 Low-Voltage Suspended Ceiling Power Distribution Systems with a limit of ≤ 30 volts ac or 60 volts dc.  
+
+</p>
+</details>
 
 **Summary**  
 Industry-accepted voltage limits are becoming more uniform across codes and standards. When using terms such as HV, LV, and ELV within the UL standards portfolio, they should comply with applicable industry-accepted definitions. Defining these terms with lower voltage limits for specific applications within a code or standard may be necessary.
