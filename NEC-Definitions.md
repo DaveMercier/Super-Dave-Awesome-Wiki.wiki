@@ -11,6 +11,7 @@ and [UL Definitions Impacted by 2023 NEC Changes](https://ul.sharepoint.com/:b:/
 * **NEC Free Access:** [NFPA.org/70](https://www.nfpa.org/codes-and-standards/all-codes-and-standards/list-of-codes-and-standards/detail?code=70) via the View this Document, FREE ACCESS link
 * **NFPA Definitions**: A complete list of NFPA definitions (2021) is available via this [link](https://www.nfpa.org/~/media/Files/Codes%20and%20standards/Glossary%20of%20terms/glossary_of_terms_2021.ashx).
 ***
+***
 _**Introduction**_  
 The complete list of NEC definitions is for use within UL Standards & Engagement to aid in aligning definitions within ULSE standards and the NEC. These definitions are also included within searches performed in the ULSE Standards Data Glossary. If a stakeholder would like a complete list of definitions, the definitions are accessible at [NFPA.org/70](https://www.nfpa.org/codes-and-standards/all-codes-and-standards/list-of-codes-and-standards/detail?code=70) via the View this Document, FREE ACCESS link. 
 
