@@ -6,6 +6,7 @@ _**​​​​Download**_ the pdf document: ​​​​​[Codes and Standards
 
 _**Purpose:**_ This document was developed in response to a stakeholder's question **"What comes first, a change in a building/electrical code or a change in a standard?** The simple answer is "it depends." A change can originate in a code or a standard depending on the type of change and the "will" of the technical committees. 
 ***
+***
 **Contents**
   * [Introduction](#introduction)
   * [Stakeholders](#stakeholders)
