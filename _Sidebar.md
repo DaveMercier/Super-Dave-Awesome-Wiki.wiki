@@ -1,6 +1,9 @@
 ### **Quick Links --->**
 
-* ​​​​​​​​​​​​​​[**Electrification**](https://ul.sharepoint.com/sites/Standards2/SitePages/Electrification.aspx) _(coming soon)_   
-* [C&S Task Force](https://ul.sharepoint.com/sites/Standards2/SitePages/CS-Task-Force.aspx)   
-* [National Electrical Code (NEC)](https://ul.sharepoint.com/sites/Standards2/SitePages/NEC-Blog.aspx) -​​​​​​​Overview of NEC process and changes​​​​​​​   
-* [ULSE 'Standards Data' Site](https://standardsdata.ul.org/) - ​​​​​​​ULSE standards information, search, and grouping   
+* [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards)
+* [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)
+* [Voltage Limits and Definitions](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions)
+​​​​​​​* [Codes and Standards Relationship](https://github.com/DaveMercier/BETA/wiki/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8BCodes-and-Standards-Relationship)  
+
+
+* [**Engineering Team SharePoint Site**](https://ul.sharepoint.com/sites/Standards2/SitePages/Standards-Engineering-Team.aspx)
