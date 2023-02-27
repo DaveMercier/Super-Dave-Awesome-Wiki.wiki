@@ -34,7 +34,7 @@ For ELV limits, technical committees should carefully consider if a lower value 
 
 <p>
 
-## **IEC 61140 Voltage Limits**
+**IEC 61140 Voltage Limits**  
 The following definitions and limits are extracted from IEC 61140:2016.  
 >_**High Voltage (HV):**_ where protection against electric shock is ensured by special measures, in particular earthing arrangements.  
 >_**Low Voltage (LV):**_ where protection against electric shock is ensured by basic protection and in general also fault protection.  
