@@ -1,7 +1,21 @@
+**_Wiki Template for the Engineering Vault_**
+***
+This is a template for use in creating a new page in the wiki.  The first section should contain the following information. 
+
+1. **Download**: Provide what specific material is intended for download on the wiki page.
+2. **Purpose**: Provide the reader with the purpose of the information provided and the intended use of the download.
+3. **Additional Resources**:  If other resources are related to the subject, provide links to those resources.
+4. **Additional Information**: The wiki page is dedicated to capturing "additional information."  Include that information here or elsewhere on the page.
+
+Using the following template, {} denotes information that should be inserted between the {}.  There is flexibility in using the template.  The layout for each page should be similar for the reader's ease of use to easily scan wiki pages for information.   
+
+***
+***
+_**Introductory Information:** As shown below, the introductory information should be between a single line and a double line._
 ***
 _**​​​​Download the {describe the item featured to be downloaded or reference site} ({type of file(s)}):**_ ​​​​{file or site link [display text]\(URL)\}
 
-_**Purpose:**_ This document was developed during the 2023 NEC code change cycle to aid in identifying new or changed definitions that may impact ULSE standards. 
+_**Purpose:**_ This document was developed {for who, when and why}. 
 
 _**Additional Resources:**_
  * **Standards Data Glossary**: These definitions are also included in the [Standards Data Glossary](https://standardsdata.ul.org/glossary) search page. When searching for a term such as "wet location" the search will provide results from ULSE's standards portfolio and the NEC.  
@@ -12,4 +26,5 @@ and [UL Definitions Impacted by 2023 NEC Changes](https://ul.sharepoint.com/:b:/
 * **NFPA Definitions**: A complete list of NFPA definitions (2021) is available via this [link](https://www.nfpa.org/~/media/Files/Codes%20and%20standards/Glossary%20of%20terms/glossary_of_terms_2021.ashx).
 ***
 ***
-_**Introduction**_  
+This area is the body of the wiki page to provide information that would be helpful to the reader.
+The page can be linked to from the SharePoint site as a source of additional information on a subject.  
