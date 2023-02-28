@@ -1,7 +1,7 @@
 ***
 ​​​​**Download:** Download the Electrical Safety Ecosystem (pdf) via _-- Available when approved ---_.  
 
-**Purpose:** This electrical safety ecosystem was developed to identify the risks associated with using electricity.  This is to be used for guidance when developing and updating ULSE standards that address electrical safety.
+**Purpose:** The electrical safety ecosystem was developed to identify the risks associated with using electricity.  This is to be used for guidance when developing and updating ULSE standards that address electrical safety.
 ***
 ***
 ### What is Electrical Safety?
