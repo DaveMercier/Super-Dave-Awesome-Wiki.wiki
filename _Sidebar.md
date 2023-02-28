@@ -10,6 +10,6 @@
  * [Standards Dashboards](https://github.com/DaveMercier/BETA/wiki/Standards-Dashboards-for-ULSE-Standards-Portfolio)
  * [Standards Data Site](https://github.com/DaveMercier/BETA/wiki/Standards-Data-Site)  
 
-**SharePoint Sites**  
+**--- SharePoint Sites ---**  
  * [**Data Science**](https://ul.sharepoint.com/sites/DataScience)  
  * [**Engineering Team**](https://ul.sharepoint.com/sites/Standards2/SitePages/Standards-Engineering-Team.aspx)
