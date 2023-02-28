@@ -6,6 +6,31 @@
 ***
 **NEC / National Electrical Code / NFPA 70**  
 
+**2026 NEC Code Change Cycle** ​  
+
+**2026 NEC First Draft** ​ 
+  * Open for Input: January 3, 2023​  
+  * Public Input Closing Date: September 7, 2023​  
+  * TC Meetings - December 2023​ (or January 2024)​  
+  * Publish First Draft​ - July 10, 2024​​    
+
+**2026 NEC Second Draft** 
+  * Deadline for Comments - August 28, 2024 ​  
+  * TC Meetings​ - October 2024​  
+  * Publish Second Draft ​- March 21, 2025​​  
+  * NITMAM Closing Date – April 18, 2025​  
+
+**Technical Meeting**
+  * NITMAM Posting Date – May 16, 2025​  
+  * Technical Meeting/NFPA Meeting (June 21, 2025)​​  
+
+**Appeals/Publish**
+  * Appeals (July 2025) / Standards Council Meeting August 2025​  
+  * Publish 2026 NEC (August/September 2025)​​  
+  * Jurisdictions begin adopting into law in 2026. 
+
+***
+
 **2023 NEC**
 * [2023 NEC Definitions](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/2023%20NEC%20Definitions.pdf?csf=1&web=1&e=CFspEh) _- Complete List_
  * [Code Change Synopsis - 2023 NEC](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/2023%20NEC%20Code%20Change%20Synopsis%20-%202022-07-20%20-%20Mercier.pdf?csf=1&web=1&e=zHnLyg)
