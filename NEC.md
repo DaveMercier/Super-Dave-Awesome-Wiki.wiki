@@ -4,6 +4,8 @@
 **Purpose**: Over 500 ULSE standards reference the NEC. ULSE standards represent approximately 97% of the standards referenced in the NEC.  The following materials cover the NEC process and changes that may broadly impact the UL standards portfolio. 
 
 ***
+**NEC/National Electrical Code/NFPA 70**  
+
 **2023 NEC**
 * [2023 NEC Definitions](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/2023%20NEC%20Definitions.pdf?csf=1&web=1&e=CFspEh) _- Complete List_
  * [Code Change Synopsis - 2023 NEC](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/2023%20NEC%20Code%20Change%20Synopsis%20-%202022-07-20%20-%20Mercier.pdf?csf=1&web=1&e=zHnLyg)
