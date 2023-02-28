@@ -1,4 +1,4 @@
-Additional **Standards Dashboard** information is available in [SharePoint](https://ul.sharepoint.com/sites/GRPNAStandardsDivision/SitePages/Standards-Dashboard.aspx). 
+Additional **Standards Dashboard** information about the Standards Dashboard, Standards Data, and Safety Data Lake is available in [SharePoint](https://ul.sharepoint.com/sites/GRPNAStandardsDivision/SitePages/Standards-Dashboard.aspx "SharePoint Site"). 
 
 ***
 [**Standards Dashboard**](https://app.powerbi.com/Redirect?action=OpenApp&appId=cca9e1f2-b168-49e3-b04d-e13ec2ecf63f&ctid=70115954-0ccd-45f0-87bd-03b2a3587569 "Link to Standards Dashboard App")  
