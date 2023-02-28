@@ -9,8 +9,7 @@ The following briefly describes the areas in the [Standards Data Site](https://s
 * **[Standards List](https://standardsdata.ul.org/list)**: _Group Standards_ by Catalog, ICS Code, Hazard Type, Project Manager, and Internal Chair.
 
 ***
-
-# Data Science unveils the power of Standards data in a new site (2020)
+**Data Science unveils the power of Standards data in a new site (2020)**  
 Pasha, Matthew, Program/Project Manager I
 
 The Data Science team recently launched a new online resource that immediately brings the ability to access, search and cross-reference the Standards portfolio into the 21st century. Recognizing the convergence of multiple initiatives − such as the Modern Standards Program, standards file conversion from SGML to XML and the sunsetting of old technology ─ the team utilized smart programming and data science techniques to deliver a robust Standards analytics suite. Located at standardsdata.ul.org, the Standards Data site provides features that will help the standards development process, accelerate standards revisions and simplify standards research. The site currently references about 1,000 of UL Standards’ nearly 1,800 documents with more being added each month. The team expects to have the full portfolio covered by the end of the year.
@@ -26,7 +25,7 @@ David Wroth, director of Data Science, sees the new Standards Data tool addressi
 The Standards Data site is currently in beta so David and the team encourage all colleagues to explore its features and functions and provide feedback to further its value. Simply email NBK.ULDataScienceSupport@ul.org with comments or questions.
 
 ***
-# Data Science team updates Standards Data Web App (2020)
+**Data Science team updates Standards Data Web App (2020)**
 Wroth, David S., Director Data Science
 
 The Data Science Team is pleased to release an update to the [Standards Data Web App](https://standardsdata.ul.org/) that we launched in beta mode during 2020. These updates are based on user feedback.
