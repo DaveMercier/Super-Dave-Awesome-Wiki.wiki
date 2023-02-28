@@ -5,10 +5,14 @@ The following briefly describes the areas in the [Standards Data Site](https://s
   * _**Document Usage**_: _Link_ in page provides insights around how customers view our standards on the Standards & Publications Site and SCCL.
 * **[Search](https://standardsdata.ul.org/search/)**: _Search keywords_ across UL standards including ISO and IEC Standards abstracts. 
 * **[Glossary](https://standardsdata.ul.org/glossary)**: _Search glossary terms_ and compare definitions used across different standards. 
-  * Includes NEC definitions from the 2023 NEC.
+  * Includes ULSE standards glossary terms and definitions from the 2023 NEC.
 * **[Standards List](https://standardsdata.ul.org/list)**: _Group Standards_ by Catalog, ICS Code, Hazard Type, Project Manager, and Internal Chair.
 
 ***
+**Data Science unveils the power of Standards data in a new site (2020)** 
+<details>
+<p>
+
 **Data Science unveils the power of Standards data in a new site (2020)**  
 Pasha, Matthew, Program/Project Manager I
 
@@ -24,8 +28,15 @@ David Wroth, director of Data Science, sees the new Standards Data tool addressi
 
 The Standards Data site is currently in beta so David and the team encourage all colleagues to explore its features and functions and provide feedback to further its value. Simply email NBK.ULDataScienceSupport@ul.org with comments or questions.
 
+</details>
+</p>
+
 ***
-**Data Science team updates Standards Data Web App (2020)**
+**Data Science team updates Standards Data Web App (2020)**  
+<details>
+<p>
+
+**Data Science team updates Standards Data Web App (2020)**  
 Wroth, David S., Director Data Science
 
 The Data Science Team is pleased to release an update to the [Standards Data Web App](https://standardsdata.ul.org/) that we launched in beta mode during 2020. These updates are based on user feedback.
@@ -41,3 +52,5 @@ Here are some highlights of the updates in this release:
 A comprehensive set of Release Notes on the website is available by clicking the “Learn More” banner at the top of the page.
 
 Please continue to provide additional feedback to David Wroth. We’re planning another update in early 2021 that will include more information and features you have requested.
+</details>
+</p>
