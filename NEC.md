@@ -1,4 +1,4 @@
-# **NEC / National Electrical Code / NFPA 70**  
+## NEC<sup>:registered:</sup> / National Electrical Code<sup>:registered:</sup> / NFPA 70<sup>:registered:</sup>  
 ***
 **Download**: Resources for download are available below. 
 
