@@ -19,6 +19,11 @@ _**​​​​Download the {describe the item featured to be downloaded or refe
 
 _**Purpose:**_ This document was developed {for who, when and why}. 
 
+_**Use**_: This document is for internal use only! 
+
+_**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
+
+***
 _**Additional Resources:**_
  * **Standards Data Glossary**: These definitions are also included in the [Standards Data Glossary](https://standardsdata.ul.org/glossary) search page. When searching for a term such as "wet location" the search will provide results from ULSE's standards portfolio and the NEC.  
 
