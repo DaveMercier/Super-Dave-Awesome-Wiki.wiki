@@ -1,12 +1,14 @@
+## **NEC / National Electrical Code / NFPA 70**  
 ***
 **Download**: Resources for download are available below. 
 
 **Purpose**: Over 500 ULSE standards reference the NEC. ULSE standards represent approximately 97% of the standards referenced in the NEC.  The following materials cover the NEC process and changes that may broadly impact the UL standards portfolio. 
-***
-***
-**NEC / National Electrical Code / NFPA 70**  
 
-**2026 NEC Code Change Cycle** ​  
+***
+
+<details>
+  <summary><h4>2026 NEC Code Change Cycle</h4></summary>  
+<p>
 
 **2026 NEC First Draft** ​ 
   * Open for Input: January 3, 2023​  
@@ -28,6 +30,9 @@
   * Appeals (July 2025) / Standards Council Meeting August 2025​  
   * Publish 2026 NEC (August/September 2025)​​  
   * Jurisdictions begin adopting into law in 2026. 
+
+</details>
+</p>
 
 ***
 
@@ -60,7 +65,7 @@
 * [The NEC Process 01/2022](https://ul.sharepoint.com/:v:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos/The%20NEC%20Process%20-%20January%202022%20-%20Mercier.mp4?csf=1&web=1&e=EskVNw)  
 * [2023 NEC Changes 02/2022](https://ul.sharepoint.com/:v:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos/2023%20NEC%20Proposed%20Changes%20-%20February%202022%20-%20Mercier.mp4?csf=1&web=1&e=qTl2g0)  
 
-**NFPA 70 Site Links**  
+**NFPA Site Links**  
 
 * [NEC Next Edition](https://nfpa.org/codes-and-standards/all-codes-and-standards/list-of-codes-and-standards/detail?code=70&tab=nextedition)  
 * [NEC Current and Prior Editions](https://nfpa.org/70)  
