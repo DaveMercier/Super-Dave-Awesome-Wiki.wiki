@@ -1,7 +1,11 @@
 ***
 ​​​​**Download:** Download the Electrical Safety Ecosystem (pdf) via _-- Available when approved ---_.  
 
-**Purpose:** The electrical safety ecosystem was developed to identify the risks associated with using electricity.  This is to be used for guidance when developing and updating ULSE standards that address electrical safety.
+**Purpose:** The electrical safety ecosystem was developed to identify the risks associated with using electricity.  This safety ecosystem will be used for guidance when developing and updating ULSE standards that address electrical safety.
+
+**Use**: This document is intended for internal use and may be shared externally with permission. 
+
+**Contact**: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") or [Alec Krabbe](mailto:Alec.Krabbe@UL.org "Email ALec") for additional information.
 ***
 ***
 ### What is Electrical Safety?
@@ -25,7 +29,7 @@
 # What is Electrical Safety?
 Electrical safety assesses the electrical hazards that may result in loss, injuries, and fatalities due to shock, fire, arc flash, and RF exposure. Addressing these hazards facilitates maintaining current safety standards and preparing for new and evolving technologies.
 
-[**Risks**](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards#risks)     -     [**Variables**](https://ul.sharepoint.com/sites/Standards2/SitePages/Electrical-Basics-for-Standards.aspx#variables-risk-factors)     -     [**Electrical Safety System**](https://ul.sharepoint.com/sites/Standards2/SitePages/Electrical-Basics-for-Standards.aspx#electrical-safety-system)
+[**Risks**](#risks)     -     [**Variables**](#variables)     -     [**Electrical Safety System**](#electrical-safety-system)
 
 ***
 # Risks  
