@@ -1,11 +1,21 @@
 ***
-_**Purpose:**_ This page was developed for notes on how to build a markdown page and manage a GitHub wiki._  
-_**Use**_: This document is an internal wiki page primarily for the engineering team's use and is available to anyone within ULSE._  
-_**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information._
+_**Purpose:**_ This page was developed for notes on how to build a markdown page and manage a GitHub wiki.  
+_**Use**_: This document is an internal wiki page primarily for the engineering team's use and is available to anyone within ULSE.  
+_**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
 
 ***
 ***
-**The Edit "Write" Display ** 
-The menu at the top of the page provides basic markdown for a document.  Highlight text and select markdown from the menu.  The Help "?" menu item explains each markdown code.  Select "Preview" to see how the markdown document will be displayed when saved. 
+**The Edit "Write" Display**   
+The menu at the top of the page provides basic markdown for a document.  Highlight text and select markdown from the menu.  The Help "?" menu item explains each markdown code.  Select "Preview" to see how the markdown document will be displayed when saved. Use the "Markdown" Edit mode.  
 
-Use "/" when creating a new document to create a directory in the repo.  "/folder/readme.md".
+**Git Hub Help:** [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)  
+
+**Miscellaneous**  
+* **Folders:** Use "/" when creating a new document to create a directory in the repo.  Example: "/folder/readme.md".  
+* **New Line**: Two spaces and enter for a new line or a blank line between text.  
+  * _Note: If the displayed text does not show a new line, go back to edit and add two spaces at the end of the text._  
+* **Ignore Markdown:** Use the \\  to ignore the markdown mark that immediately follows the \\.  
+* **Link Address**:  _**\[Text Displayed\](URL "Hover Text")**_ is the format for a link in a document.  [GitHub Help](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links "Link Address Help")
+  * Text in \[  \] is the text displayed in the document and the link is in the \(  \). The hover text in the "" is optional.  
+* **Email Link**: \[Dave Mercier](mailto:dave.mercier@UL.org "Email Dave")  
+  * Text in \[  \] is the text displayed in the document, the link is in the \(  \), and the hover text in the "" is optional.    
