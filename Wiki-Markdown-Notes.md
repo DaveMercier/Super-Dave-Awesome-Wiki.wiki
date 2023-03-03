@@ -11,7 +11,6 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
 **Git Hub Help:** [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)  
 
 **Miscellaneous**  
-* **Folders:** Use "/" when creating a new document to create a directory in the repo.  Example: "/folder/readme.md".  
 * **New Line**: Two spaces and enter for a new line or a blank line between text.  
   * _Note: If the displayed text does not show a new line, go back to edit and add two spaces at the end of the text._  
 * **Ignore Markdown:** Use the \\  to ignore the markdown mark that immediately follows the \\.  
@@ -22,3 +21,5 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
 * **Collapsed Sections:** Organizing information with collapsed sections 
 [Creating a collapsed section](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections#creating-a-collapsed-section)  
   * You can streamline your Markdown by creating a collapsed section with the \<details\> tag.  
+* **Folders:** Use "/" when creating a new document to create a directory in the repo.  Example: "/folder/readme.md".  
+  * **Example** of folders in a repository. [Git for Teams file for workshops](https://gitlab.com/gitforteams/gitforteams/-/tree/master/)  
