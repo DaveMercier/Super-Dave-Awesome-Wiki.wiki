@@ -9,20 +9,12 @@ _**Purpose:**_ This document was developed in response to a stakeholder's questi
 **Use**: This document is intended for internal use and may be shared externally to aid stakeholders in understanding the relationship between ULSE standards and codes that reference those standards.. 
 
 **Contact**: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
-***
 
 ***
-***
-**Content**
-  * [Introduction](#introduction)
-  * [Stakeholders](#stakeholders)
-  * [Codes](#codes)
-  * [Enforcement](#enforcement)
-  * [Conclusion](#conclusion)
-  * [References](#references)
+**Wiki Content:**  [Introduction](#introduction) - [Stakeholders](#stakeholders) - [Codes](#codes) - [Enforcement](#enforcement) - [Conclusion](#conclusion) - [References](#references)
 
 <!--<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>-->
-
+***
 ***
 
 
