@@ -1,11 +1,11 @@
 ### **Quick Links --->**
-
-* [Engineering Vault Wiki](https://github.com/DaveMercier/BETA/wiki)
-* [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards)  
+* [About the Engineering Vault Wiki](https://github.com/DaveMercier/BETA/wiki)
+* ​​​​​​​[Codes and Standards Relationship](https://github.com/DaveMercier/BETA/wiki/C%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bodes-and-Standards-Relationship)
+* [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards) 
 * [NEC](https://github.com/DaveMercier/BETA/wiki/NEC)
 * [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)  
 * [Voltage Limits and Definitions](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions)  
-* ​​​​​​​[Codes and Standards Relationship](https://github.com/DaveMercier/BETA/wiki/C%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bodes-and-Standards-Relationship)
+
 
 **Data Science**
  * [Standards Dashboards](https://github.com/DaveMercier/BETA/wiki/Standards-Dashboards-for-ULSE-Standards-Portfolio)
