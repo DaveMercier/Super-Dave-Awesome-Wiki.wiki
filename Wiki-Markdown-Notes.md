@@ -22,6 +22,11 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
 [Creating a collapsed section](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections#creating-a-collapsed-section).  
   * You can streamline your Markdown by creating a collapsed section with the \<details\> tag. 
   * How to use \<details\> \<summary\> expandable content [GitHub](https://gist.github.com/scmx/eca72d44afee0113ceb0349dd54a84a2#file-using-details-summary-github-md) 
+* **Registered Trademark**: <sup>:registered:</sup> = \<sup\>\: registered\:\</sup\>  
+  * Note no space before or after the work registered. "sup" is the superscript markdown.
+
+
+**Files**
 * **Folders:** Use "/" when creating a new document to create a directory in the repo.  Example: "/folder/readme.md".  
   * **Example** of folders in a repository. [Git for Teams file for workshops](https://gitlab.com/gitforteams/gitforteams/-/tree/master/)  
 
