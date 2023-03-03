@@ -24,20 +24,26 @@
 
 ***
 
-**Quick Links --->**  
-* [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards)  
+### **Quick Links --->**
+* [About the Engineering Vault Wiki](https://github.com/DaveMercier/BETA/wiki)
+* ​​​​​​​[Codes and Standards Relationship](https://github.com/DaveMercier/BETA/wiki/C%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bodes-and-Standards-Relationship)
+* [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards) 
+* [NEC](https://github.com/DaveMercier/BETA/wiki/NEC)
 * [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)  
 * [Voltage Limits and Definitions](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions)  
-* [Codes and Standards Relationship](https://github.com/DaveMercier/BETA/wiki/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8BCodes-and-Standards-Relationship)  
 
-**Data Science**  
-* [Standards Dashboards](https://github.com/DaveMercier/BETA/wiki/Standards-Dashboards-for-ULSE-Standards-Portfolio)  
-* [Standards Data Site](https://github.com/DaveMercier/BETA/wiki/Standards-Data-Site)  
 
-**--- SharePoint Sites ---**
-* [Data Science](https://ul.sharepoint.com/sites/DataScience)  
-* [Engineering Team](https://ul.sharepoint.com/sites/Standards2/SitePages/Standards-Engineering-Team.aspx)  
+**Data Science**
+ * [Standards Dashboards](https://github.com/DaveMercier/BETA/wiki/Standards-Dashboards-for-ULSE-Standards-Portfolio)
+ * [Standards Data Site](https://github.com/DaveMercier/BETA/wiki/Standards-Data-Site)  
 
+**--- SharePoint Sites ---**  
+ * [**Data Science**](https://ul.sharepoint.com/sites/DataScience)  
+ * [**Engineering Team**](https://ul.sharepoint.com/sites/Standards2/SitePages/Standards-Engineering-Team.aspx)
+
+**-- Engineering Team Job Aids ---**  
+ * [Wiki Template for the Vault](https://github.com/DaveMercier/BETA/wiki/Wiki-Template-for-the-Vault)
+ * [How to Markdown a Wiki Doc](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes "Cheat Sheet")
 ***
 
 <!-- Me playing with images
