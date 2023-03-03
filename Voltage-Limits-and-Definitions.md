@@ -2,6 +2,11 @@
 ​​​​**Download:** Download the Voltage Limits and Definitions Technical Report (pdf) via _-- Available when approved ---_.  
 
 **Purpose:** This technical report was created to address the evolving alignment of voltage limits and definitions in codes and standards.  This can be used for guidance when addressing voltage levels used in ULSE standards.
+
+**Use**: This document is for internal use and may be **_shared with permission_** to aid stakeholders in understanding the different voltage limits used in codes and standards. 
+
+**Contact**: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
+***
 ***
 ****Contents****
   * [**Introduction**](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions#introduction)
