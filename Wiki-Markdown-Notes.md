@@ -29,6 +29,7 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
 **Files**
 * **Folders:** Use "/" when creating a new document to create a directory in the repo.  Example: "/folder/readme.md".  
   * **Example** of folders in a repository. [Git for Teams file for workshops](https://gitlab.com/gitforteams/gitforteams/-/tree/master/)  
+  * You cannot create an empty folder and then add files to that folder; instead, creating a folder must happen together with adding at least a single file.  
 
 
 **Online Tools**  
