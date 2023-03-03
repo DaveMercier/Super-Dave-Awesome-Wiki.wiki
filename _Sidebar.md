@@ -17,3 +17,4 @@
 
 **-- Engineering Team Job Aids ---**  
  * [Wiki Template for the Vault](https://github.com/DaveMercier/BETA/wiki/Wiki-Template-for-the-Vault)
+ * [How to Markdown a Wiki Doc](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes "Cheat Sheet")
