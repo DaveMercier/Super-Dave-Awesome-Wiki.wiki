@@ -18,11 +18,15 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
   * Text in \[  \] is the text displayed in the document and the link is in the \(  \). The hover text in the "" is optional.  
 * **Email Link**: \[Dave Mercier](mailto:dave.mercier@UL.org "Email Dave")  
   * Text in \[  \] is the text displayed in the document, the link is in the \(  \), and the hover text in the "" is optional.  
-* **Collapsed Sections:** Organizing information with collapsed sections 
-[Creating a collapsed section](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections#creating-a-collapsed-section)  
-  * You can streamline your Markdown by creating a collapsed section with the \<details\> tag.  
+* **Collapsed/Expandable Sections:** Organizing information with collapsed/expandable sections 
+[Creating a collapsed section](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections#creating-a-collapsed-section).  
+  * You can streamline your Markdown by creating a collapsed section with the \<details\> tag. 
+  * How to use \<details\> \<summary\> expandable content [GitHub](https://gist.github.com/scmx/eca72d44afee0113ceb0349dd54a84a2#file-using-details-summary-github-md) 
 * **Folders:** Use "/" when creating a new document to create a directory in the repo.  Example: "/folder/readme.md".  
   * **Example** of folders in a repository. [Git for Teams file for workshops](https://gitlab.com/gitforteams/gitforteams/-/tree/master/)  
 
+
 **Online Tools**  
 * [**Markdown and Preview (side-by-side)**](https://dillinger.io/)  
+* [**Converting a Word or Google Document**](https://word2md.com/ "Word to MD")  
+
