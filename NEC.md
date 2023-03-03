@@ -4,6 +4,10 @@
 
 **Purpose**: Over 500 ULSE standards reference the NEC. ULSE standards represent approximately 97% of the standards referenced in the NEC.  The following materials cover the NEC process and changes that may broadly impact the UL standards portfolio. 
 
+**Use**: The information on this wiki page is intended for internal use and may be shared externally with permission. 
+
+**Contact**: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
+***
 ***
 
 <details>
