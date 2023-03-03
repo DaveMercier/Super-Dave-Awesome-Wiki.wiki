@@ -1,5 +1,10 @@
-Additional **Standards Dashboard** information about the Standards Dashboard, Standards Data, and Safety Data Lake is available in [SharePoint](https://ul.sharepoint.com/sites/GRPNAStandardsDivision/SitePages/Standards-Dashboard.aspx "Standards Dashboard SharePoint Site"). 
+***
+**Purpose**: This wiki page was developed for internal use to provide an overview of data science apps and sites.  Additional **Standards Dashboard** information about the Standards Dashboard, Standards Data, and Safety Data Lake is available in [SharePoint](https://ul.sharepoint.com/sites/GRPNAStandardsDivision/SitePages/Standards-Dashboard.aspx "Standards Dashboard SharePoint Site"). 
 
+**Use**: This wiki page is for internal use only!
+
+**Contact**: Contact [Andrew Kapp](mailto:E.Andrew.Kapp@ul.org "Email Andrew") for additional information.
+***
 ***
 [**Standards Dashboard**](https://app.powerbi.com/Redirect?action=OpenApp&appId=cca9e1f2-b168-49e3-b04d-e13ec2ecf63f&ctid=70115954-0ccd-45f0-87bd-03b2a3587569 "Link to Standards Dashboard App")  
 Gain insights into CSDS proposal requests, work areas, and user activity. Review trends in standards revenue and document usage on the Standards & Publications Site and SCCL.  Filter and search to understand more about a specific standards portfolio.
