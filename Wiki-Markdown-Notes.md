@@ -18,4 +18,7 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
 * **Link Address**:  _**\[Text Displayed\](URL "Hover Text")**_ is the format for a link in a document.  [GitHub Help](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links "Link Address Help")
   * Text in \[  \] is the text displayed in the document and the link is in the \(  \). The hover text in the "" is optional.  
 * **Email Link**: \[Dave Mercier](mailto:dave.mercier@UL.org "Email Dave")  
-  * Text in \[  \] is the text displayed in the document, the link is in the \(  \), and the hover text in the "" is optional.    
+  * Text in \[  \] is the text displayed in the document, the link is in the \(  \), and the hover text in the "" is optional.  
+* **Collapsed Sections:** Organizing information with collapsed sections 
+[Creating a collapsed section](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections#creating-a-collapsed-section)  
+  * You can streamline your Markdown by creating a collapsed section with the \<details\> tag.  
