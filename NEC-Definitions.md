@@ -5,7 +5,7 @@ _**Purpose:**_ This document was developed during the 2023 NEC code change cycle
 
 **Use**: This document is for _**internal use only**_! This is NFPA-copyrighted material.  We have permission to use this internally to aid in developing standards and glossary terms. 
 
-**Contact**: Contact [Dave Mercier](mailto:dave.mercier@UL.org) for additional information.
+**Contact**: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
 ***
 _**Additional Resources:**_
  * **Standards Data Glossary**: These definitions are also included in the [Standards Data Site Glossary](https://standardsdata.ul.org/glossary) search page. When searching for a term such as "wet location" the search will provide results from ULSE's standards portfolio and the NEC.  
