@@ -23,3 +23,6 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
   * You can streamline your Markdown by creating a collapsed section with the \<details\> tag.  
 * **Folders:** Use "/" when creating a new document to create a directory in the repo.  Example: "/folder/readme.md".  
   * **Example** of folders in a repository. [Git for Teams file for workshops](https://gitlab.com/gitforteams/gitforteams/-/tree/master/)  
+
+**Online Tools**  
+* [**Markdown and Preview (side-by-side)**](https://dillinger.io/)  
