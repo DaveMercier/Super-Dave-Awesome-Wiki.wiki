@@ -24,7 +24,7 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
   * How to use \<details\> \<summary\> expandable content [GitHub](https://gist.github.com/scmx/eca72d44afee0113ceb0349dd54a84a2#file-using-details-summary-github-md) 
 * **Registered Trademark**: <sup>:registered:</sup> = \<sup\>\: registered\:\</sup\>  
   * Note no space before or after the work registered. "sup" is the superscript markdown.
-
+* **Hacks**: Workarounds for things not officially supported by Markdown. [Hacks](https://www.markdownguide.org/hacks/ "Be Careful")  
 
 **Files**
 * **Folders:** Use "/" when creating a new document to create a directory in the repo.  Example: "/folder/readme.md".  
