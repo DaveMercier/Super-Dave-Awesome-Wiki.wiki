@@ -8,11 +8,7 @@
 **Contact**: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
 ***
 ***
-****Contents****
-  * [**Introduction**](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions#introduction)
-  * [**Recommended Approach**](#recommended-approach)
-  * [**IEC 61140 Voltage Limits**](#iec-61140-voltage-limits)
-  * [**Canadian and United States Defined Voltage Limits**](#canadian-and-united-states-defined-voltage-limits)
+**Contents**:  [**Introduction**](#introduction) / [**Recommended Approach**](#recommended-approach) / [**IEC 61140 Voltage Limits**](#iec-61140-voltage-limits) / [**Canadian and United States Defined Voltage Limits**](#canadian-and-united-states-defined-voltage-limits)
 
 <!--<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>-->
 
