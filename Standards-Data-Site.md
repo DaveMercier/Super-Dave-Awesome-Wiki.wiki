@@ -1,3 +1,12 @@
+***
+**Purpose**: This wiki page was developed for internal use to provide an overview of the [Standards Data Site](https://standardsdata.ul.org/).
+
+**Use**: This wiki page is for internal use only!
+
+**Contact**: Contact [Andrew Kapp](mailto:E.Andrew.Kapp@ul.org "Email Andrew") for additional information.
+***
+***
+
 # Standards Data Site
 The following briefly describes the areas in the [Standards Data Site](https://standardsdata.ul.org/).
 
