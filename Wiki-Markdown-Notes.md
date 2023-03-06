@@ -18,7 +18,9 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
   * Text in \[  \] is the text displayed in the document and the link is in the \(  \). The hover text in the "" is optional.  
 * **Email Link**: \[Dave Mercier](mailto:dave.mercier@UL.org "Email Dave")  
   * Text in \[  \] is the text displayed in the document, the link is in the \(  \), and the hover text in the "" is optional.  
-* **Collapsed/Expandable Sections:** Organizing information with collapsed/expandable sections 
+* **Teams Link**: [Chat with Me in Teams](https://teams.microsoft.com/l/chat/0/0?users=dave.mercier@ul.org "Chat with Dave")
+  * This uses the following as the "link" address https://teams.microsoft.com/l/chat/0/0?users=dave.mercier@ul.org  
+* **Collapsed/Expandable Sections:** Organizing information with collapsed/expandable sections  
 [Creating a collapsed section](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections#creating-a-collapsed-section).  
   * You can streamline your Markdown by creating a collapsed section with the \<details\> tag. 
   * How to use \<details\> \<summary\> expandable content [GitHub](https://gist.github.com/scmx/eca72d44afee0113ceb0349dd54a84a2#file-using-details-summary-github-md) 
