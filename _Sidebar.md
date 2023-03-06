@@ -4,6 +4,7 @@
 * [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards) 
 * [NEC](https://github.com/DaveMercier/BETA/wiki/NEC)
 * [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)  
+* [Tech Talks List](https://github.com/DaveMercier/BETA/wiki/Tech-Talks-List)  
 * [Voltage Limits and Definitions](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions)  
 
 
