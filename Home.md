@@ -19,6 +19,7 @@
 * [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)  
 * [Standards Dashboards for ULSE Standards Portfolio](https://github.com/DaveMercier/BETA/wiki/Standards-Dashboards-for-ULSE-Standards-Portfolio)  
 * [Standards Data Site](https://github.com/DaveMercier/BETA/wiki/Standards-Data-Site)  
+* [Tech Talks List](https://github.com/DaveMercier/BETA/wiki/Tech-Talks-List)  
 * [Voltage Limits and Definitions](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions)  
 * [Wiki Template for the Vault](https://github.com/DaveMercier/BETA/wiki/Wiki-Template-for-the-Vault)  
 * [Wiki Markdown Notes](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes)
