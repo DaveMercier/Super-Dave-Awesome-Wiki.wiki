@@ -9,6 +9,19 @@
 
 **Contact**: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
 ***
+### Table of Contents
+- [Basic Steps / Introduction](#general-steps-in-creating-a-video)
+  * [General Steps in Creating a Video](#general-steps-in-creating-a-video)
+  * [**Introduction**](#--introduction--)
+  * [**How to Use Best Practices**](#--how-to-use-best-practices--)
+* [Engineering Team Educational Videos – Communications Plan](#engineering-team-educational-videos---communications-plan)
+* [Development of a Basic Engineering Team Video](#development-of-a-basic-engineering-team-video)
+* [Systematic Approach to Video Development](#systematic-approach-to-video-development)
+* [Examples Demonstrating Best Practices](#examples-demonstrating-best-practices)
+* [Branding Guidelines](#branding-guidelines)
+* [Resources](#resources)
+
+***
 ***
 ## General Steps in Creating a Video  
 The first two steps _defining the objective and planning_ the content is common to all types of communication.  After these steps come the steps unique to developing a video.  Become familiar with these steps when working with others in recording a video for distribution.  _Scriptwriting and storyboarding_ are typically developed with the slide deck used for a presentation.  
