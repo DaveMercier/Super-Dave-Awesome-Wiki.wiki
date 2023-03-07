@@ -14,6 +14,7 @@
 ***
 **Wiki Pages TOC**  _(alphabetical)_  
 * [Codes and Standards Relationship](https://github.com/DaveMercier/BETA/wiki/C%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bodes-and-Standards-Relationship)  
+* [Educational Videos Best Practices](https://github.com/DaveMercier/BETA/wiki/Educational-Videos-Best-Practices)  
 * [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards)  
 * [NEC](https://github.com/DaveMercier/BETA/wiki/NEC)
 * [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)  
