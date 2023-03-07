@@ -64,14 +64,13 @@ _External_
 * Showcase the role that science and engineering play in standards that address the safety, security, and sustainability of products and systems. 
 * Opportunity for staff to explore select topics to learn how science and engineering impact their standards. 
 * Educational resource to help staff educate technical committee members to understand the link between standards and safety-based engineering.
+
 </details>  
 
 ***  
 
 ### Development of a Basic Engineering Team Video  
-
 <details>  
- 
 <summary>Expand Section for Development of a Basic Engineering Team Video</summary>   
 
 ***
@@ -109,6 +108,8 @@ Educational videos, such as a lab tour or demonstration of a test is a more comp
 <details>  
  
 <summary>Expand Section for Systematic Approach to Video Development</summary>  
+
+***
 
 **Introduction**
 A systematic approach to the development of the Engineering Team's educational video production process consists of four main steps:  
@@ -209,9 +210,7 @@ Publish: Once the post-production is complete and the video has been exported fr
  * Chapters: Turn on "Chapters" under video settings and select "Chapters" in the sidebar. Select "New Chapter" to add a title, and then in the time box, type or drag to the appropriate time in the video for the new chapter.
  * These Stream settings are based on menu items available in August 2022.
 * Sharing the Video Link
- * The easiest way is to go to the link on the SharePoint page, right-click, copy the link, and then paste it into the email or document.
-
-
+ * The easiest way is to go to the link on the SharePoint page, right-click, copy the link, and then paste it into the email or document.  
 
 **Examples: The following are three examples of types of videos typically created as educational videos by the Engineering Team.**  
 
@@ -231,18 +230,17 @@ Publish: Once the post-production is complete and the video has been exported fr
  * Record video segments needed for the "story."
  * Bring video files into the video editor
  * Edit, as needed, files in the video editor.
- * Insert the standard intro and outro into the video. 
+ * Insert the standard intro and outro into the video.  
  
-________________________________________
-
-
-
+</details> 
 
 ### Examples Demonstrating Best Practices
 
 <details>  
 
 <summary> Expand Section for Examples Demonstrating Best Practices </summary>  
+
+***
 
 **Introduction**  
 The following are two videos demonstrating Engineering Team best practices and available for viewing on the Engineering Team's SharePoint site. 
@@ -309,33 +307,27 @@ The Engineering Team's intern's presentation is available on the Engineering Tea
   * Added chapters for introduction, UL Standards & Engagement, Green Building Standards, and Conclusion.
 
 </details>  
-________________________________________
- 
+
 ### Branding Guidelines  
-
 <details>  
+<summary> Expand Section for Branding Guidelines </summary>   
 
-<summary> Expand Section for Branding Guidelines </summary> 
-
-The following are general guidelines to remember when developing a video.  
-•	Use "UL Standards & Engagement" as the org name (with an ampersand). 
-o	Do not refer to our org as "Underwriters Laboratories, ULSE, UL Standards and Engagement, or UL Standards."
-•	Use the current logo (horizontal) in the top left or top right corner. For center placement, use the vertical logo. 
-o	https://hub.ul.com/logo-overview-ul-research-institutes-and-ul-standards-engagement.
-•	Videos intended for outside audiences are to be reviewed by Denice Durrant and George Borlase.
-•	Videos intended to be viewed by outside stakeholders and not using current logos and color codes should submit videos to Starfish for brand review.
-o	 https://ul.sharepoint.com/sites/HorizonsNewsletter/SitePages/Checking-New-and-Existing-Communications-for-Brand-Adherence.aspx
-
-________________________________________
-
-</details> 
+***
+The following are general guidelines to remember when developing a video.    
+* Use "UL Standards & Engagement" as the org name (with an ampersand). 
+ * Do not refer to our org as "Underwriters Laboratories, ULSE, UL Standards and Engagement, or UL Standards."
+* Use the current logo (horizontal) in the top left or top right corner. For center placement, use the vertical logo. 
+ * https://hub.ul.com/logo-overview-ul-research-institutes-and-ul-standards-engagement.
+* Videos intended for outside audiences are to be reviewed by Denice Durrant and George Borlase.
+* Videos intended to be viewed by outside stakeholders and not using current logos and color codes should submit videos to Starfish for brand review.
+ * https://ul.sharepoint.com/sites/HorizonsNewsletter/SitePages/Checking-New-and-Existing-Communications-for-Brand-Adherence.aspx
+</details>
 
 ### Resources  
-
 <details>  
-
 <summary> Expand Section for Resources </summary>
 
+***
 **DaVinci Resolve Training**: https://www.blackmagicdesign.com/products/davinciresolve/training  
 * Training Videos: Introduction to Editing: Part 1 and 2 – Video and Project Files  
 * Training Books: The Beginner's Guide to DaVinci Resolve and The Editor's Guide to DaVinci Resolve (PDF and Project Files)   
