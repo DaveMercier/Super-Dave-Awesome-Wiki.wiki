@@ -120,34 +120,34 @@ Educational videos, such as a lab tour or demonstration of a test is a more comp
 
 **Introduction**
 A systematic approach to the development of the Engineering Team's educational video production process consists of four main steps:  
-* Pre-Production: The stage for mapping out your strategy and script. 
-* Production: The phase in which the video is recorded or shot. 
-* Post-Production: The editing of the video and adding other components such as a uniform branded introduction (Intro) and an ending (outro).
-* Publish: Post the video for the intended audience.  
+* **Pre-Production**: The stage for mapping out your strategy and script. 
+* **Production**: The phase in which the video is recorded or shot. 
+* **Post-Production:** The editing of the video and adding other components such as a uniform branded introduction (Intro) and an ending (outro).
+* **Publish**: Post the video for the intended audience.  
 
 The most challenging part of recording a presentation beyond a screen recording of a Team's presentation is understanding the components needed to publish a final video. The following provides a systematic approach to developing educational videos (Tech Talks) for internal use.
 
 **Pre-Production**
 Pre-production is very similar to preparing for a non-recorded presentation. The added complexity is how the presentation will be recorded and everything is ready for the recording. The following should be used to develop a checklist to address the recording component fully and a backup plan if technology fails.
 
-* Who will be recording the presentation?  
-  * Teams: Limited people have permission to record the presentation made with Teams. Determine who has the ability/availability to record the presentation before the presentation.    
-  * Camera/Operator: Before the presentation, ensure an appropriate room is reserved and all equipment is operational. Lighting and acoustics are critical for acceptable recordings. Also, ensure that the camera operator is available and familiar with the equipment.  
-* What is to be recorded?  
- * Teams: 
+* **Who will be recording the presentation?**  
+  * **Teams**: Limited people have permission to record the presentation made with Teams. Determine who has the ability/availability to record the presentation before the presentation.    
+  * **Camera/Operator**: Before the presentation, ensure an appropriate room is reserved and all equipment is operational. Lighting and acoustics are critical for acceptable recordings. Also, ensure that the camera operator is available and familiar with the equipment.  
+* **What is to be recorded?**  
+ * **Teams**: 
    * Slides/audio only? 
    * The presenter with slides? 
    * Q&A from the audience?
- * In Person:
+ * **In Person**:
    * Presenter/interviewee?
    * Interaction with the audience?
    * If in a lab: Equipment only, equipment with test specimen, lab technician, etc.
-* Permission to Record
+* **Permission to Record**
   * If recording in a lab or other property, do you have permission to record? 
   * If recording in Teams or with an audience, do you have the audience's permission to record by telling them the presentation will be recorded before pressing the record button?
-* International Audience
+* **International Audience**
   * If working with an international audience, translation may be needed. If so, work with the appropriate person to determine if/how translation will be handled.
-* External Audience
+* **External Audience**
   * If the presentation is for an external audience, it needs to be provided to Denice Durrant and George Borlase, so they are aware of the presentation and content.
 
 **Production (Video Recording)**
@@ -155,21 +155,21 @@ The central part of the production is the video recording. If in Teams, it is a 
 
 One should never go into production without completing pre-production pre-planning. Having at least two people working together ensures everything is set before recording. Review the pre-production planning checklist to ensure nothing is overlooked during production. Check the list before recording and immediately after recording so that if anything is missed, you can record the missed item.
 
-* Checklist – A checklist is critical to make sure nothing is overlooked! A checklist is a best practice, and most people regret not creating one and checking it twice before, during, and after recording.
-* Early Set-Up – Make sure equipment and internet connections, if applicable, are working. Make certain presenters and others involved in the production arrive early for set-up. How early? Early enough to ensure everything is in working order and, if needed, there is enough time to go to the backup plan.
-* Start Recording: Press the Record Button – Don't ask why this is on the list. Just make sure it is always on your checklist.
-* State to the Audience the Presentation is Being Recorded.
-* Stop Recording
-* Checklist – Review the checklist to make sure nothing was overlooked.
-* Final Review – Note if there are any portions of the recording that needs to be removed during editing. If there are deadlines for posting the video, make sure everyone knows their assignments and when they need to be delivered.
+* **Checklist **– A checklist is critical to make sure nothing is overlooked! A checklist is a best practice, and most people regret not creating one and checking it twice before, during, and after recording.
+* **Early Set-Up** – Make sure equipment and internet connections, if applicable, are working. Make certain presenters and others involved in the production arrive early for set-up. How early? Early enough to ensure everything is in working order and, if needed, there is enough time to go to the backup plan.
+* **Start Recording**: Press the Record Button – Don't ask why this is on the list. Just make sure it is always on your checklist.
+* **State to the Audience the Presentation is Being Recorded.**
+* **Stop Recording**
+* **Checklist **– Review the checklist to make sure nothing was overlooked.
+* **Final Review** – Note if there are any portions of the recording that needs to be removed during editing. If there are deadlines for posting the video, make sure everyone knows their assignments and when they need to be delivered.
 
 **Post Production**
 
-Video Editing: The following provides information on the video editing approach once all the materials are provided to the video editor. 
+**Video Editing**: The following provides information on the video editing approach once all the materials are provided to the video editor. 
 
-Materials Needed for the Editor
+**Materials Needed for the Editor**
 The video editor will need guidance on what should be included or excluded (cut) from the video. The editor will also need a copy of the video(s), an audio recording (if applicable), and any graphics, such as a slide deck from the presentation. The following should be used as a checklist when working with an editor.
-* Guidance
+* **Guidance**
   * What part, if any, of the beginning/end of the video should be cut?
   * Is there anything else in the video that needs to be cut?
   * If there are questions from the audience, should they be cut?
@@ -180,10 +180,10 @@ The video editor will need guidance on what should be included or excluded (cut)
   * Confirm that the standard Tech Talk intro/outro is to be used.
   * Confirm intended audience.
   * Confirm materials meet branding requirements for internal use.
-* Components
+* **Components**
   * Provide video recording to the editor. Files are easily shared in Teams or OneDrive.  Emailing is not preferred due to file size.
   * Are any additional graphics, slide decks, or audio needed in the video? Provide these files the same way as the video file or, if small enough, email them.
-* Intro and Outro
+* **Intro and Outro**
   * Components are used to ensure uniformity for videos in the Engineering Team's video library. These [instructions ](https://ul.sharepoint.com/:w:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos/Intro-Outro%20Instructions.docx?d=we48b54fcd132443ebe978b31e107b13c&csf=1&web=1&e=7WiYdN)detail how the intro and outro were developed.
   * Components meet UL Standards & Engagement branding requirements as of August 2022.  
   * The intro and the outro are inserted at the video's beginning and end.
@@ -192,15 +192,15 @@ The video editor will need guidance on what should be included or excluded (cut)
  * **Outro (Standard Tech Talk Ending Graphic)**
    * [Link ](https://ul.sharepoint.com/:i:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos/Outro%20-Tech%20Talk.jpg?csf=1&web=1&e=i4FhXu)to outro graphic file.
 
-Publish: Once the post-production is complete and the video has been exported from the video editing app (such as DaVinci Resolve), it needs to be posted for the intended audience. The approach taken for Tech Talk videos is to share with UL Standards & Engagement via the Engineering Teams SharePoint site. The following are the steps for posting.
+**Publish**: Once the post-production is complete and the video has been exported from the video editing app (such as DaVinci Resolve), it needs to be posted for the intended audience. The approach taken for Tech Talk videos is to share with UL Standards & Engagement via the Engineering Teams SharePoint site. The following are the steps for posting.
 
-* Saving the Video File: Save the file to the UL Standards & Engagement Team directory using one of the following methods. If sharing outside UL Standards & Engagement, check the share permissions to ensure your audience can access the file.
+* **Saving the Video File**: Save the file to the UL Standards & Engagement Team directory using one of the following methods. If sharing outside UL Standards & Engagement, check the share permissions to ensure your audience can access the file.
   * SharePoint
     * The Sharepoint directory is "Documents > Standards Engineering Team > SET Internal Sharepoint Site Documents > Videos." ([Link](https://ul.sharepoint.com/sites/GRPNAStandardsDivision/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x012000C8296544DA620D45B090580C24DF17AA&View=%7B971D11B8%2DD21F%2D4201%2D81FE%2DB3051028A801%7D&id=%2Fsites%2FGRPNAStandardsDivision%2FShared%20Documents%2FStandards%20Engineering%20Team%2FSET%20Internal%20SharePoint%20Site%20Documents%2FVideos&viewid=971d11b8%2Dd21f%2D4201%2D81fe%2Db3051028a801))
   * Team's 
     * In the Teams column, select UL Standards & Engagement Team/Standards Engineering Team, then in the top menu, choose files.
     * The Teams directory is "Standards Engineering Team > SET Internal Sharepoint Site Documents > Videos"
-* Posting the Video Link: Select the Sharepoint page to add the link to the video file. The following instructions show how to add a link in the Engineering Vault under Tech talks.
+* **Posting the Video Link**: Select the Sharepoint page to add the link to the video file. The following instructions show how to add a link in the Engineering Vault under Tech talks.
   * Go to the Standards Engineering Team Engineering Vault. ([Link](https://ul.sharepoint.com/sites/Standards2/SitePages/EngineeringVault.aspx))
   * Select edit in the top right corner.
   * Go to the Tech Talk section on the page.
@@ -210,13 +210,13 @@ Publish: Once the post-production is complete and the video has been exported fr
   * Insert the link copied from the saved location into the address field and select save. 
   * Republish the page (top right corner).
   * Test the link to make sure it works. 
-* Viewer Settings in Stream:
+* **Viewer Settings in Stream**:
   * After posting the video and testing the link, you will see that Stream (the video player used within SharePoint) displays a menu in the top right corner. 
-  * Thumbnail:  To set what the start screen will be before playing the video, select "Video Settings" and then Thumbnail. You can select a frame from the video or upload a graphic.
-  * About: Click on "Add a description to explain what this video is about." under the video if a detailed description of the video is needed.
-  * Chapters: Turn on "Chapters" under video settings and select "Chapters" in the sidebar. Select "New Chapter" to add a title, and then in the time box, type or drag to the appropriate time in the video for the new chapter.
+  * **Thumbnail**:  To set what the start screen will be before playing the video, select "Video Settings" and then Thumbnail. You can select a frame from the video or upload a graphic.
+  * **About**: Click on "Add a description to explain what this video is about." under the video if a detailed description of the video is needed.
+  * **Chapters**: Turn on "Chapters" under video settings and select "Chapters" in the sidebar. Select "New Chapter" to add a title, and then in the time box, type or drag to the appropriate time in the video for the new chapter.
   * These Stream settings are based on menu items available in August 2022.
-* Sharing the Video Link
+* **Sharing the Video Link**
   * The easiest way is to go to the link on the SharePoint page, right-click, copy the link, and then paste it into the email or document.  
 
 **Examples: The following are three examples of types of videos typically created as educational videos by the Engineering Team.**  
@@ -261,32 +261,32 @@ The following are two videos demonstrating Engineering Team best practices and a
 **Intern Presentation**
 The Engineering Team's intern's presentation is available on the Engineering Team SharePoint site in the Engineering Vault under Tech Talks. The video is available via this [link](https://ul.sharepoint.com/:v:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos/SET%20Intern%202022%20-%20Sean.mp4?csf=1&web=1&e=VbyaN1).
 
-* Purpose: Educate the Audience on Intern Projects and Accomplishments
-* Preparation: 
+* **Purpose**: Educate the Audience on Intern Projects and Accomplishments
+* **Preparation**: 
   * Type: Hybrid presentation at RTP.
   * Location: Reserved Room/Test Equipment
     * Make sure equipment works in the room for a Teams presentation by reserving the space for the presentation a week before the presentation and testing equipment.
   * Camera(s): Elected to have a separate camera record the presentation. 
   * Video: Determine who will record the Teams video. Denice Durrant has recording rights within Teams if the Teams presentation recording is needed.
   * Editor: Determine who will edit the video to provide all collateral needed for the video.
-* Obtain/Deliver Video, Sound, and Graphics 
+* **Obtain/Deliver Video, Sound, and Graphics** 
   * Graphics: Slide deck provided to convert each slide to a jpg to use if needed in the final edit.
   * Files were provided to the editor via a link in Teams.
   * JPG files were created by using the Export function in PowerPoint.
- * Video:
+ * **Video**:
    * Camera Recording: Files were provided to the editor via a link in Teams.
    * Teams Recording: The file is obtained with the person recording providing the editor a link that can be used to download the video.
- * Sound: All needed sound was included in the video files.
- * Back-Up Materials: Due to this being the intern's last day, a prerecording using a webcam was provided if there technical issues with the recordings during the formal presentation.
-* Delivery Method: Providing links to materials in Teams has proven to be a successful method of sharing large files with the video editor.
-* Editor:
-   * Focus: Determine if, in editing, the focus is on the slide deck/graphics or the presenter.
-  * Edit: The editor edits the video and inserts the proper intro/outro in the video.
-  * Finished Video: The editor will save the finished video file on their computer and then share a [link](https://ul.sharepoint.com/:f:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos?csf=1&web=1&e=AHgkf1) to the file or a specific location. Typically, the file is saved on the Engineering Team SharePoint site available via this link. 
+ * **Sound**: All needed sound was included in the video files.
+ * **Back-Up Materials**: Due to this being the intern's last day, a prerecording using a webcam was provided if there technical issues with the recordings during the formal presentation.
+* **Delivery Method**: Providing links to materials in Teams has proven to be a successful method of sharing large files with the video editor.
+* **Editor**:
+  * **Focus**: Determine if, in editing, the focus is on the slide deck/graphics or the presenter.
+  * **Edit**: The editor edits the video and inserts the proper intro/outro in the video.
+  * **Finished Video**: The editor will save the finished video file on their computer and then share a [link](https://ul.sharepoint.com/:f:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos?csf=1&web=1&e=AHgkf1) to the file or a specific location. Typically, the file is saved on the Engineering Team SharePoint site available via this link. 
 
 **International Presentation**
-* Purpose: Describe how standards relate to green buildings. ([Link](https://ul.sharepoint.com/:v:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos/Green%20Building%20and%20Standards%20-%20Tech%20Talk.mp4?csf=1&web=1&e=gDCnmT))
-* Preparation: 
+* **Purpose**: Describe how standards relate to green buildings. ([Link](https://ul.sharepoint.com/:v:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos/Green%20Building%20and%20Standards%20-%20Tech%20Talk.mp4?csf=1&web=1&e=gDCnmT))
+* **Preparation**: 
   * Audience: Worked with the international team to determine audiences interests.
   * Type: Pre-recorded using Teams. The presenter (Spencer Barbour) coordinated with International Team to provide a copy of the slide deck so it could include translation for the local audience.
   * Script: A script was developed and provided to the translator to aid in translation. 
@@ -295,23 +295,23 @@ The Engineering Team's intern's presentation is available on the Engineering Tea
   * Review:
     * External Audience:  Denice Durrant and George Borlase were provided a copy for review.
     * Branding Review: No review is needed since the presentation utilized the standard approved UL Standards & Engagement PowerPoint template. 
-* Obtain/Deliver Video, Sound, and Graphics 
+* **Obtain/Deliver Video, Sound, and Graphics** 
   * Graphics: Used JPG of the title slide.
     * The title slide's JPG file was created using the Export function in PowerPoint.
   * Video:
     * Teams Recording: Drag and drop the recording into Teams chat for the editor to download.
   * Sound: All needed sound was included in the video files.
-* Delivery Method: Providing links to materials in Teams for the video editor to download and edit.
-* Editor:
-  * Focus: Determine if, in editing, the focus is on the slide deck/graphics or the presenter. The presentation required no editing. 
-  * Edit: The editor edits the video and inserts the proper intro/outro in the video. 
+* **Delivery Method**: Providing links to materials in Teams for the video editor to download and edit.
+* **Editor**:
+  * **Focus**: Determine if, in editing, the focus is on the slide deck/graphics or the presenter. The presentation required no editing. 
+  * **Edit**: The editor edits the video and inserts the proper intro/outro in the video. 
     * Deleted video without content at the end of the presentation.
     * Added intro Tech Talk video segment.
     * Inserted the title slide from the slide deck between the intro and the presentation for a simple transition between the introduction and the presentation.
     * Added the outro Tech Talk slide at the end of the presentation. 
-  * Finished Video: The editor saves the finished video file on the Engineering Team SharePoint site available via this [link](https://ul.sharepoint.com/:f:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos?csf=1&web=1&e=AHgkf1). The slide deck in PDF format is saved along with the video file. 
-  * Post Slide deck: The Teck Talk video and slide deck (PDF) links are added to the Engineering Team's SharePoint Site.
-  * Stream Enhancements: 
+  * **Finished Video**: The editor saves the finished video file on the Engineering Team SharePoint site available via this [link](https://ul.sharepoint.com/:f:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos?csf=1&web=1&e=AHgkf1). The slide deck in PDF format is saved along with the video file. 
+  * **Post Slide Deck**: The Teck Talk video and slide deck (PDF) links are added to the Engineering Team's SharePoint Site.
+  * **Stream Enhancements**: 
     * Selected frame for thumbnail. Utilized frame with intro slide added during editing.
     * Additional information is provided in the About Video section.
     * Added chapters for introduction, UL Standards & Engagement, Green Building Standards, and Conclusion.
