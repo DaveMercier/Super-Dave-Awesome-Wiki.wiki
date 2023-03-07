@@ -30,6 +30,8 @@ These best practices provide guidelines for educational videos created by the UL
 ### **How to Use Best Practices**  
 The best practice document provides a communication plan for our educational videos' objectives, strategy, tactics, and key messaging. Use this to understand the intended use of our videos and share with others if asked about the purpose of our videos.   Included are two examples of an engineering team video with an overview and link for each video demonstrating Engineering Team Best Practices. A detailed systematic approach to developing engineering team educational videos is provided to aid in developing your video.  
 
+***
+
 ### Engineering Team Educational Videos – Communications Plan  
 <details>  
 <summary>Expand Section for Communications Plan</summary> 
@@ -74,6 +76,7 @@ _External_
 <summary>Expand Section for Development of a Basic Engineering Team Video</summary>   
 
 ***
+**Development of a Basic Engineering Team Video**  
 **Introduction**  
 Engineering Team educational video development is based on the Engineering Team Educational Videos – Communications Plan developed to provide consistency in the development and use of educational videos produced by the engineering team. The video's primary use is for internal educational purposes and sharing with technical committee members on an as-needed basis. Videos developed for external use should be developed by UL Standards & Engagement Communications. The following is a summary of how the Engineering Team approaches developing videos.  
 
@@ -103,6 +106,8 @@ Educational videos, such as a lab tour or demonstration of a test is a more comp
 
 </details>  
 
+***  
+
 ### Systematic Approach to Video Development  
 
 <details>  
@@ -110,6 +115,7 @@ Educational videos, such as a lab tour or demonstration of a test is a more comp
 <summary>Expand Section for Systematic Approach to Video Development</summary>  
 
 ***
+**Systematic Approach to Video Development** 
 
 **Introduction**
 A systematic approach to the development of the Engineering Team's educational video production process consists of four main steps:  
@@ -234,6 +240,8 @@ Publish: Once the post-production is complete and the video has been exported fr
  
 </details> 
 
+***
+
 ### Examples Demonstrating Best Practices
 
 <details>  
@@ -242,6 +250,7 @@ Publish: Once the post-production is complete and the video has been exported fr
 
 ***
 
+**Examples Demonstrating Best Practices**  
 **Introduction**  
 The following are two videos demonstrating Engineering Team best practices and available for viewing on the Engineering Team's SharePoint site. 
 * The "Intern Presentation" provides an example of a presentation recorded on-site using a video camera rather than recording the online video feed. The slides from the presentation were added to the video recording during editing.  ([Link](https://ul.sharepoint.com/:v:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Videos/SET%20Intern%202022%20-%20Sean.mp4?csf=1&web=1&e=VbyaN1))
@@ -308,11 +317,14 @@ The Engineering Team's intern's presentation is available on the Engineering Tea
 
 </details>  
 
+***
+
 ### Branding Guidelines  
 <details>  
 <summary> Expand Section for Branding Guidelines </summary>   
 
 ***
+**Branding Guidelines**  
 The following are general guidelines to remember when developing a video.    
 * Use "UL Standards & Engagement" as the org name (with an ampersand). 
  * Do not refer to our org as "Underwriters Laboratories, ULSE, UL Standards and Engagement, or UL Standards."
@@ -323,11 +335,15 @@ The following are general guidelines to remember when developing a video.
  * https://ul.sharepoint.com/sites/HorizonsNewsletter/SitePages/Checking-New-and-Existing-Communications-for-Brand-Adherence.aspx
 </details>
 
+***
+
 ### Resources  
 <details>  
 <summary> Expand Section for Resources </summary>
 
 ***
+
+**Resources**  
 **DaVinci Resolve Training**: https://www.blackmagicdesign.com/products/davinciresolve/training  
 * Training Videos: Introduction to Editing: Part 1 and 2 – Video and Project Files  
 * Training Books: The Beginner's Guide to DaVinci Resolve and The Editor's Guide to DaVinci Resolve (PDF and Project Files)   
@@ -339,3 +355,5 @@ The following are general guidelines to remember when developing a video.
 * Brand Review: https://ul.sharepoint.com/sites/HorizonsNewsletter/SitePages/Checking-New-and-Existing-Communications-for-Brand-Adherence.aspx  
 * Brand Fonts: UL Moderate font files can be downloaded at https://hub.ul.com/ul-research-institutes-and-ul-standards-engagement/assets/ul-moderat-font. Instructions on how to install fonts in Windows are available via this [link](https://support.microsoft.com/en-us/office/add-a-font-b7c5f17c-4426-4b53-967f-455339c564c1).  
 </details>  
+
+***
