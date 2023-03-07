@@ -1,7 +1,8 @@
 ## Educational Videos Best Practices
 ### How to Make an Engineering Team Tech Talk Video
 ***
-**Download**: Engineering Team Educational Videos - Best Practices (pdf/ppt) (coming soon).   
+**Download**: Engineering Team Educational Videos - Best Practices (pdf/ppt) (coming soon).   A list of engineering team tech talks is available on this 
+ [wiki page](https://github.com/DaveMercier/BETA/wiki/Tech-Talks-List#engineering-team-educational-videos "List of Tech Talks").
 
 **Purpose**: _Engineering Team Job Aid._ These best practices provide guidelines for educational videos created by the UL Standards & Engagement Engineering Team. 
 
