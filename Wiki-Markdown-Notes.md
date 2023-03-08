@@ -36,6 +36,6 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
 
 
 **Online Tools**  
-* [**Markdown and Preview (side-by-side)**](https://dillinger.io/)  
+* **Markdown and Preview (side-by-side)**: Here of two options, [**dillinger**](https://dillinger.io/ "Link to Dillinger") and [**stackedit**](https://stackedit.io/app# "Link to stackedit").
 * [**Converting a Word or Google Document**](https://word2md.com/ "Word to MD")  
 
