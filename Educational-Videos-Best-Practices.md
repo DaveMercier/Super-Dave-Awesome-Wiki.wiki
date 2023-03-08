@@ -148,14 +148,14 @@ Pre-production is very similar to preparing for a non-recorded presentation. The
   * **Teams**: Limited people have permission to record the presentation made with Teams. Determine who has the ability/availability to record the presentation before the presentation.    
   * **Camera/Operator**: Before the presentation, ensure an appropriate room is reserved and all equipment is operational. Lighting and acoustics are critical for acceptable recordings. Also, ensure that the camera operator is available and familiar with the equipment.  
 * **What is to be recorded?**  
- * **Teams**: 
-   * Slides/audio only? 
-   * The presenter with slides? 
-   * Q&A from the audience?
- * **In Person**:
-   * Presenter/interviewee?
-   * Interaction with the audience?
-   * If in a lab: Equipment only, equipment with test specimen, lab technician, etc.
+  * **Teams**: 
+    * Slides/audio only? 
+    * The presenter with slides? 
+    * Q&A from the audience?
+  * **In Person**:
+    * Presenter/interviewee?
+    * Interaction with the audience?
+    * If in a lab: Equipment only, equipment with test specimen, lab technician, etc.
 * **Permission to Record**
   * If recording in a lab or other property, do you have permission to record? 
   * If recording in Teams or with an audience, do you have the audience's permission to record by telling them the presentation will be recorded before pressing the record button?
@@ -169,7 +169,7 @@ The central part of the production is the video recording. If in Teams, it is a 
 
 One should never go into production without completing pre-production pre-planning. Having at least two people working together ensures everything is set before recording. Review the pre-production planning checklist to ensure nothing is overlooked during production. Check the list before recording and immediately after recording so that if anything is missed, you can record the missed item.
 
-* **Checklist **– A checklist is critical to make sure nothing is overlooked! A checklist is a best practice, and most people regret not creating one and checking it twice before, during, and after recording.
+* **Checklist**– A checklist is critical to make sure nothing is overlooked! A checklist is a best practice, and most people regret not creating one and checking it twice before, during, and after recording.
 * **Early Set-Up** – Make sure equipment and internet connections, if applicable, are working. Make certain presenters and others involved in the production arrive early for set-up. How early? Early enough to ensure everything is in working order and, if needed, there is enough time to go to the backup plan.
 * **Start Recording**: Press the Record Button – Don't ask why this is on the list. Just make sure it is always on your checklist.
 * **State to the Audience the Presentation is Being Recorded.**
