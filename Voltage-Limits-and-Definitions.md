@@ -1,11 +1,14 @@
 ***
-​​​​**Download:** Download the Voltage Limits and Definitions Technical Report (pdf) via _-- Available when approved ---_.  
+​​​​**Download:** Download the Voltage Limits and Definitions Technical Report: _**NEW**_ [Voltage Definitions (2023/03/14)(pdf)](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/Voltage%20Definitions%20ver%201.0.pdf?csf=1&web=1&e=iskqIL).  
 
 **Purpose:** This technical report was created to address the evolving alignment of voltage limits and definitions in codes and standards.  This can be used for guidance when addressing voltage levels used in ULSE standards.
 
 **Use**: This document is for internal use and may be **_shared with permission_** to aid stakeholders in understanding the different voltage limits used in codes and standards. 
 
 **Contact**: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
+
+**Additional Information:** The report was presented to the C&S Task Force on March 14, 2023.  It is based on a request by John Wade for information on what are the "correct" voltage terms and limits to be used in the ULSE portfolio based on the differences in 2022.  It was published during the Canadian Electrical Code cycle as the CE Code was being updated to the voltages in the 2023 report.  
+
 ***
 ***
 **Contents**:  [**Introduction**](#introduction) / [**Recommended Approach**](#recommended-approach) / [**IEC 61140 Voltage Limits**](#iec-61140-voltage-limits) / [**Canadian and United States Defined Voltage Limits**](#canadian-and-united-states-defined-voltage-limits)
@@ -13,7 +16,7 @@
 <!--<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>-->
 
 ***
-# **Voltage Limits and Definitions Technical Report -**  **Draft**
+# **Voltage Limits and Definitions Technical Report -**  
 
 | **Shock Hazard** | **Voltage Level** | **Fire Hazard** |
 | :---: | :---: | :---: |
