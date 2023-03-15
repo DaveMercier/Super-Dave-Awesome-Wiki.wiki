@@ -18,12 +18,14 @@
 * [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards)  
 * [NEC](https://github.com/DaveMercier/BETA/wiki/NEC)
 * [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)  
+* [SharePoint Engineering Site Best Practices](https://github.com/DaveMercier/BETA/wiki/SharePoint---Engineering-Site-Best-Practices) 
 * [Standards Dashboards for ULSE Standards Portfolio](https://github.com/DaveMercier/BETA/wiki/Standards-Dashboards-for-ULSE-Standards-Portfolio)  
 * [Standards Data Site](https://github.com/DaveMercier/BETA/wiki/Standards-Data-Site)  
 * [Tech Talks List](https://github.com/DaveMercier/BETA/wiki/Tech-Talks-List)  
 * [Voltage Limits and Definitions](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions)  
+* [Wiki Markdown Notes](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes)  
 * [Wiki Template for the Vault](https://github.com/DaveMercier/BETA/wiki/Wiki-Template-for-the-Vault)  
-* [Wiki Markdown Notes](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes)
+
 ***
 
 ### **Quick Links --->**
@@ -50,7 +52,7 @@
  * [SharePoint Engineering Site Best Practices](https://github.com/DaveMercier/BETA/wiki/SharePoint---Engineering-Site-Best-Practices)   
 ***
 
-<!-- Me playing with images
+<!-- Dave M playing with images
 wil ![download](https://user-images.githubusercontent.com/126216313/221077835-d795b034-de4f-477d-a896-43114ba40939.png)
 Wil <img src="https://user-images.githubusercontent.com/126216313/221077835-d795b034-de4f-477d-a896-43114ba40939.png" width=25% height=25%>)
 
