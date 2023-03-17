@@ -1,7 +1,7 @@
 <!-- -->
 <!-- -->
 ***
-_**​​​​Download**_ the pdf document: ​​​​​[Codes and Standards Relationship](https://github.com/DaveMercier/BETA/blob/main/Codes%20and%20Standards%20Relationship%20Ver%201.1.pdf)
+_**​​​​Download**_: ​​​​​[Codes and Standards Relationship](https://github.com/DaveMercier/BETA/blob/main/Referenced%20Files/Codes%20and%20Standards%20Relationship%20Ver%201.1.pdf "View PDF") _(pdf)(2022/08/08)_ 
 / View via [Horizons Newsletter Link](https://ul.sharepoint.com/sites/HorizonsNewsletter/SitePages/The-Relationship-Between-Codes-and-Standards.aspx)
 
 _**Purpose:**_ This document was developed in response to a stakeholder's question **"What comes first, a change in a building/electrical code or a change in a standard?** The simple answer is "it depends." A change can originate in a code or a standard depending on the type of change and the "will" of the technical committees. 
