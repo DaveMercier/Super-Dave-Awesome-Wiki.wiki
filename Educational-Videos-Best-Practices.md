@@ -1,7 +1,8 @@
 ## Educational Videos Best Practices
 ### How to Make an Engineering Team Tech Talk Video
 ***
-**Download**: [Engineering Team Educational Videos - Best Practices](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Engineering%20Vault/Best%20Practice%20-%20SET%20Educational%20Videos%20-%20Ver%201.0.pdf?csf=1&web=1&e=51dd71 "View PDF") _(2023/01)(pdf)_ (ppt coming soon).   A list of engineering team tech talks is available on this 
+**Download**: [Engineering Team Educational Videos - Best Practices](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Engineering%20Vault/Best%20Practice%20-%20SET%20Educational%20Videos%20-%20Ver%201.0.pdf?csf=1&web=1&e=51dd71 "View PDF") _(pdf)(2023/01)_ / [Slide Deck](https://github.com/DaveMercier/BETA/blob/main/Referenced%20Files/Best%20Practice%20-%20SET%20Videos%20-%20Slides%20-%20Ver%201.0.pdf "View Slide Deck") _(pdf)(2023/01)_.   
+A list of engineering team tech talks is available on this 
  [wiki page](https://github.com/DaveMercier/BETA/wiki/Tech-Talks-List#engineering-team-educational-videos "List of Tech Talks").
 
 **Purpose**: _Engineering Team Job Aid._ These best practices provide guidelines for educational videos created by the UL Standards & Engagement Engineering Team. 
