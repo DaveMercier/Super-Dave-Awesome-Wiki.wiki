@@ -24,7 +24,7 @@
 * [Tech Talks List](https://github.com/DaveMercier/BETA/wiki/Tech-Talks-List)  
 * [Voltage Limits and Definitions](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions)  
 * [Wiki Markdown Notes](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes)  
-* [Wiki Template for the Vault](https://github.com/DaveMercier/BETA/wiki/Wiki-Template-for-the-Vault)  
+* [Wiki Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template)  
 
 ***
 
@@ -46,7 +46,7 @@
  * [**Engineering Team**](https://ul.sharepoint.com/sites/Standards2/SitePages/Standards-Engineering-Team.aspx)
 
 **-- Engineering Team Job Aids ---**  
- * [Wiki Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template-for-the-Vault)
+ * [Wiki Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template)
  * [How to Markdown a Wiki Doc](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes "Cheat Sheet")
  * [Educational Videos Best Practices](https://github.com/DaveMercier/BETA/wiki/Educational-Videos-Best-Practices) 
  * [SharePoint Engineering Site Best Practices](https://github.com/DaveMercier/BETA/wiki/SharePoint---Engineering-Site-Best-Practices)   
