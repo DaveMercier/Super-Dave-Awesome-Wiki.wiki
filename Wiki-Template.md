@@ -1,4 +1,4 @@
-**_Wiki Template for the Engineering Vault_**
+**_Wiki Template_**
 ***
 This is a template for use in creating a new page in the wiki.  The first section should contain the following information. 
 
