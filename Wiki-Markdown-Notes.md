@@ -39,3 +39,12 @@ The menu at the top of the page provides basic markdown for a document.  Highlig
 * **Markdown and Preview (side-by-side)**: Here are two options, [**dillinger**](https://dillinger.io/ "Link to Dillinger") and [**stackedit**](https://stackedit.io/app# "Link to stackedit").
 * [**Converting a Word or Google Document**](https://word2md.com/ "Word to MD")  
 
+### Here are some tips on how to format a wiki for use by an AI tool such as Bard:
+
+* **Use clear and concise language.** Bard is trained on a massive dataset of text and code, so it can understand complex concepts. However, it is still important to use clear and concise language when writing for Bard.
+* **Use headings and subheadings.** Bard can understand the structure of a wiki by looking at the headings and subheadings. This will help Bard to find the information it is looking for more easily.
+* **Use images and videos.** Bard can understand and process images and videos. This can be a great way to illustrate complex concepts or to make your wiki more engaging.
+* **Use cross-references.** Bard can understand cross-references, so it can easily find information that is related to what it is reading. This can help Bard to learn more about a topic and to understand the connections between different pieces of information.
+* **Use a consistent style.** Bard will be able to understand your wiki more easily if you use a consistent style. This means using the same font, font size, and spacing throughout your wiki.
+
+Following these tips will help you to format your wiki in a way that is easy for Bard to understand and use.
