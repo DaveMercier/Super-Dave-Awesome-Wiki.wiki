@@ -30,8 +30,14 @@ _**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") f
 
 **Writing prompts**: If you're struggling to get started, AI chat can provide writing prompts to help you express your thoughts. You can ask the AI chat to suggest a starting sentence or phrase.
 
-> ***Remember, AI chat is a tool to help you with your writing, it's not a substitute for your own creativity and expertise.***
+**Rewrite a sentence** _Input_: Rewrite: A hyperlink can be provided to others within ULSE after the information is placed in a folder, SharePoint, or the wiki.  
+>_Response:_ Sure, here's another way to say that:  
+> After you put information in a folder, SharePoint, or the wiki, you can share it with others by providing a hyperlink.  
+> A hyperlink is a link that allows you to jump to another location on the web. When you provide a hyperlink to someone else, they can click on it to access the information you have shared.  
+
+***
+***Remember, AI chat is a tool to help you with your writing. It's not a substitute for your own creativity and expertise.***
 
 Use AI chat to overcome writer's block and generate new ideas, but only rely on it partially to create your technical writing content.  You are the subject matter expert for the specific subject matter, the intended audience, and how the information will be applied.  It is only a tool and should never be used to write the document for you.  
-
-**Examples** of AI chat tools include ChatGPT, Google Bard, Microsoft Bing Chat, and Grammerly.
+***
+**Examples** of generative AI chat tools include ChatGPT, Google Bard, Microsoft Bing Chat, and Grammerly.
