@@ -12,7 +12,7 @@ _*you need a fresh perspective to get unstuck and update this wiki page as new t
 > * **You** know how the information will be applied by your audience.
 ***
 ***
-If you're experiencing writer's block while working on technical writing, here are a few ways that AI chat might be able to help:
+**If you're experiencing writer's block**, here are a few ways that AI chat might be able to help:
 
 **Brainstorming:** Sometimes, you need a fresh perspective to get unstuck. AI chat can generate ideas and prompt you with questions about your topic. You can start by asking AI chat questions like  
  - What are some common issues that people encounter?
