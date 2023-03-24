@@ -1,5 +1,5 @@
 ***
-# Technical Writing Tips Using AI Chat
+# Technical Writing Tips Using Generative AI
 ***
 _**Purpose:**_ This page was developed to aid engineering team members on how to overcome writer's block when creating a technical report. The focus is on using new (2023) AI tools such as ChatGPT and Grammer checkers in technical writing.  
 _**Use**_: This document is an internal wiki page primarily for the engineering team's use and is available to anyone within ULSE.  
