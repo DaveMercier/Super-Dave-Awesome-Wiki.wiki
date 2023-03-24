@@ -3,8 +3,7 @@
 ***
 _**Purpose:**_ This page was developed to aid engineering team members on how to overcome writer's block when creating a technical report. The focus is on using new (2023) AI tools such as ChatGPT and Grammer checkers in technical writing.  
 _**Use**_: This document is an internal wiki page primarily for the engineering team's use and is available to anyone within ULSE.  
-_**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
-_*you need a fresh perspective to get unstuck and update this wiki page as new tools or techniques become available.  
+_**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.  
 
 > ***AI chat is a tool to help you with your writing. _It's not a substitute for your own creativity and expertise._***  
 > * **You** are the subject matter expert.
