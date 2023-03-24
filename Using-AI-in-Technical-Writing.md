@@ -35,4 +35,4 @@ If you're experiencing writer's block while working on technical writing, here a
 
 Use AI chat to overcome writer's block and generate new ideas, but only rely on it partially to create your technical writing content.  You are the subject matter expert for the specific subject matter, the intended audience, and how the information will be applied.  It is only a tool and should never be used to write the document for you.  
 
-**Examples** of AI chat tools include ChatGPT, Google Bard, Microsoft Bing Chat, and Grammerly. # 
+**Examples** of AI chat tools include ChatGPT, Google Bard, Microsoft Bing Chat, and Grammerly.
