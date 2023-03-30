@@ -18,6 +18,7 @@
 * [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards)  
 * [NEC](https://github.com/DaveMercier/BETA/wiki/NEC)
 * [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)  
+* [Online Instructions](https://github.com/DaveMercier/BETA/wiki/Online-Instructions)  
 * [SharePoint Engineering Site Best Practices](https://github.com/DaveMercier/BETA/wiki/SharePoint---Engineering-Site-Best-Practices) 
 * [Standards Dashboards for ULSE Standards Portfolio](https://github.com/DaveMercier/BETA/wiki/Standards-Dashboards-for-ULSE-Standards-Portfolio)  
 * [Standards Data Site](https://github.com/DaveMercier/BETA/wiki/Standards-Data-Site)  
@@ -35,6 +36,7 @@
 * [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards) 
 * [NEC](https://github.com/DaveMercier/BETA/wiki/NEC)
 * [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)  
+* [Online Instructions](https://github.com/DaveMercier/BETA/wiki/Online-Instructions)  
 * [Voltage Limits and Definitions](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions)  
 
 
