@@ -2,7 +2,7 @@
 ***
 # Online Instructions in Standards Technical Report
 ***
-_**​​​​Download:**_ The third revision of the technical report on online instructions used in the UL standards portfolio, ["Online Instructions and Markings Technical Report"](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/Online%20Instructions%20-%20Version%201.3%20-%202023-03-30.pdf?csf=1&web=1&e=4OfSDF).    
+_**​​​​Download:**_ The third revision of the technical report on online instructions used in the UL standards portfolio, ["Online Instructions and Markings Technical Report"](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/Online%20Instructions%20-%20Version%201.3%20-%202023-03-30.pdf?csf=1&web=1&e=4OfSDF "View/Download PDF").    
 
 _**Purpose:**_ This document was developed based on the increased use of online instructions in safety standards. The report was created during the 2023 NEC revision cycle where an informational note was added that online instructions were acceptable.  This report is intended to assist TCs when adding or updating the allowance of online instructions in a standard. 
 
@@ -11,9 +11,9 @@ _**Use**_: This document is for internal use and may be shared with TCs when pro
 _**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
 
 _**Revison History**_: 
- * 2021/09/09 [Ver 1.1](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/Online%20Instructions%20-%20Version%201.1%20-%202021-09-09.pdf?csf=1&web=1&e=NJKSNP) - Original report titled "UL Standards Division - Guidance for Online Instructions and Markings"  
- * 2022/07/22 [Ver 1.2](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/Online%20Instructions%20-%20Version%201.2%20-%202022-07-22.pdf?csf=1&web=1&e=PH6rII) - Updated to comply with new UL Standards & Engagement branding.  
- * 2023/03/30 [Ver 1.3](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/Online%20Instructions%20-%20Version%201.3%20-%202023-03-30.pdf?csf=1&web=1&e=4OfSDF) - Updated as shown below.  
+ * 2021/09/09 [Ver 1.1](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/Online%20Instructions%20-%20Version%201.1%20-%202021-09-09.pdf?csf=1&web=1&e=NJKSNP "View/Download PDF") - Original report titled "UL Standards Division - Guidance for Online Instructions and Markings"  
+ * 2022/07/22 [Ver 1.2](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/C%26S%20Task%20Force/Online%20Instructions%20-%20Version%201.2%20-%202022-07-22.pdf?csf=1&web=1&e=PH6rII "View/Download PDF") - Updated to comply with new UL Standards & Engagement branding.  
+ * 2023/03/30 [Ver 1.3](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/Online%20Instructions%20-%20Version%201.3%20-%202023-03-30.pdf?csf=1&web=1&e=4OfSDF "View/Download PDF") - Updated as shown below.  
    * Added Appendix D - QR Code trademark information stating no need to recognize QR Code trademark based on legal guidance.
    * Renamed from "Guidance Document" to "Technical Report" to align with current (2023) naming practices for engineering team reports. 
    * Removed Spencer Barbour as a contact due to his move to UL Solutions. 
