@@ -11,7 +11,10 @@ _**Use**_: This document is for internal use and may be shared with TCs when pro
 _**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
 
 _**Revison History**_: 
- * 2021/??/?? Ver 1.0 - Original report titled "Guidance..."  
- * ??/??/2022 Ver 1.? - Updated to comply with new UL Standards & Engagement branding.  
- * ??/??/2023 Ver 1.? - Added appendix D - QR code trademark information, renamed from "Guidance Document" to "Technical Report" to align with current (2023) naming practices for engineering team reports. Removed contact Spencer Barbour due to his move to UL Solutions. 
+ * 2021/09/09 Ver 1.1 - Original report titled "UL Standards Division - Guidance for Online Instructions and Markings"  
+ * 2022/07/22 Ver 1.2 - Updated to comply with new UL Standards & Engagement branding.  
+ * 2023/03/30 Ver 1.3 - Updated as shown below.  
+   * Added Appendix D - QR code trademark information (do not need to recognize trademark based on legal guidance.
+   * Renamed from "Guidance Document" to "Technical Report" to align with current (2023) naming practices for engineering team reports. 
+   * Removed Spencer Barbour as a contact due to his move to UL Solutions. 
 ***
