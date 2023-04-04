@@ -9,10 +9,12 @@ _**Purpose:**_ This wiki page was developed for the engineering team's use when 
 
 _**Use**_: This document is intended for the engineering team's use only! 
 
-_**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") or [Mariah Dixon](mailto:mariah.dixon@UL.org "Email Mariah") for additional information.
+_**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") or [Mariah Dixon](mailto:mariah.dixon@UL.org "Email Mariah") for additional information.  
+ * **SharePoint Site Edit Log**: When editing the main engineering team pages, such as the home page and engineering vault, the individual making the changes should log those changes into the linked [Excel file](https://ul.sharepoint.com/:x:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Engineering%20Team%20Sharepoint%20Site%20Edit%20Log.xlsx?d=wac2f9bed6b4945d586016957d4ec2b5e&csf=1&web=1&e=CTQAb5 "Log Sheet Link").  It is optional for a paged maintained by a single person, such as an Ecosystem page, to be logged.
 
 ***
 ***
+## Best Practices for SharePoint Site
 * **Date information** - Date information in reports and also provide the date in the link to the report, document, etc.
   * The date allows the user to know when the report was written before accessing it and also allows easier site maintenance to note NEW documents and when a document is dated and should be archived.
 * **NEW Document Link** - A posted document should be clearly marked **"NEW"** when posted. The designation should be removed in 3 to 6 months 
