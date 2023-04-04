@@ -20,6 +20,7 @@
 **-- Engineering Team Job Aids ---**  
  * [Wiki Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template)
  * [How to Markdown a Wiki Doc](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes "Cheat Sheet")  
+ * [Job Aid Template](https://github.com/DaveMercier/BETA/wiki/Job-Aid-Template "Job Aid Template")  
  * [Educational Videos Best Practices](https://github.com/DaveMercier/BETA/wiki/Educational-Videos-Best-Practices)  
  * [SharePoint Engineering Site Best Practices](https://github.com/DaveMercier/BETA/wiki/SharePoint---Engineering-Site-Best-Practices)  
  * [Using AI in Technical Writing](https://github.com/DaveMercier/BETA/wiki/Using-AI-in-Technical-Writing)
