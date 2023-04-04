@@ -18,7 +18,7 @@
  * [**Engineering Team**](https://ul.sharepoint.com/sites/Standards2/SitePages/Standards-Engineering-Team.aspx)
 
 **-- Engineering Team Job Aids ---**  
- * [Wiki Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template)
+ * [Wiki Page Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template)
  * [How to Markdown a Wiki Doc](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes "Cheat Sheet")  
  * [Job Aid Template](https://github.com/DaveMercier/BETA/wiki/Job-Aid-Template "Job Aid Template")  
  * [Educational Videos Best Practices](https://github.com/DaveMercier/BETA/wiki/Educational-Videos-Best-Practices)  
