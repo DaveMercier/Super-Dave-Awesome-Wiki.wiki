@@ -1,5 +1,5 @@
 ***
-# File Folder Structure - Engineering Team  
+# File Folder Structure - Engineering Team Job Aid
 The following is a guide for the engineering teams' SharePoint file folder structure. You may need to adjust it to fit specific needs. However, it should provide a good starting point for creating/maintaining a folder structure that will help keep our shared files organized and easy to use.  
 
 ## SharePoint/Teams Folders:
@@ -18,27 +18,31 @@ The SharePoint/Teams file folders are located in SharePoint with access via Micr
 
 **The following is a WORK IN PROGRESS**  
 
-### **Private Folders: "GRP.US.Standards Data Science & Engineering Team**"   
+## **Private Folders: "GRP.US.Standards Data Science & Engineering Team**"   
 Folders under the root folder "Documents."  
 
-**Documents>**   
-> :file_folder: 2019 Initiatives: Single Excel File (Wil Template for 2019 Initiatives "Blank") Delete?   
-> :file_folder: Communications: Single Slidedeck (Wil Oct 2019) Move?  
-> :file_folder: **General**: Used for folders and files.  
-> :file_folder: Meeting Reports: Single Word Doc (Dave IAEI Oct 2019 Report) Move?   
-* Clean-up by removing inactive 2019 folders?
+### **Documents>**   
+ 
+* Clean-up by removing inactive 2019 folders?  
 
-  
-|**"Documents>General" Folders**| Contents|  
+|**"Documents>" Subfolders** | Contents |   
+|:-----|:-----------|   
+| :file_folder: 2019 Initiatives | Single Excel File (Wil Template for 2019 Initiatives "Blank") Delete? |  
+| :file_folder: Communications | Single Slidedeck (Wil Oct 2019) Move?  |  
+| :file_folder: **General**  |  Used for folders and files.  |  
+| :file_folder: Meeting Reports|  Single Word Doc (Dave IAEI Oct 2019 Report) Move? |  
+
+### Documents>General  
+|**"Documents>General" Subfolders**| Contents|  
 |:-----|:--------------|  
-|:file_folder: **2022 Workflow** |  2022 Engineering Team Excel spreadsheet for weekly meetings.   |  
+| :file_folder: **2022 Workflow** |  2022 Engineering Team Excel spreadsheet for weekly meetings.   |  
 | :file_folder: **2023 Workflow** | 2023 Engineering Team Excel spreadsheet for weekly meetings.   |  
 | :file_folder: **Articles** | Collection of industry-published articles. (1 file)   |
 | :file_folder: **Case Studies** | ULSE standard case studies (subfolders 2022 and 2023)  |
 | :file_folder: **Case Studies** | ULSE standard case studies (subfolders 2022 and 2023)  |  
 | :file_folder: **Clifton Strengths** | Individual team members Clifton Strength results.    |  
 | :file_folder: **Conferences & Travel Reports** | Team member reports (subfolders 2022 and 2023)   |  
-| :file_folder: **Engineering** | Team Files including team member folders (|30 subfolders)   |  
+| :file_folder: **Engineering** | Team Files including team member folders (>30 subfolders)   |  
 | :file_folder: **Fact Sheets** | Fact Sheets for Safety Ecosystems   |  
 | :file_folder: **Global Impact Meetings** | Slidedecks from meetings (subfolders 2020, 2021, and 2022)     |  
 | :file_folder: **Horizontal Requirements** | Finalized horizontal requirement guidance reports (Authors: Schmid, Barbour, Dixon)  |  
@@ -50,7 +54,38 @@ Folders under the root folder "Documents."
 | :file_folder: **Strategy Documents** | Data Science & Engineering Team Strategy slide deck (subfolder 2023)    |  
 | :file_folder: **Team Bios** | Slidedeck with Data Science & Engineering Team Bios (2023 March)|   
 
+***
 
+### ULSE Access Folders: "UL Standards & Engagement"   
+|**"Documents>Standards Engineering Team" Subfolders**| Contents|  
+|:-----|:--------------|  
+| :file_folder: 2019 Archive |  2019 Year in Review slide decks  |   
+| :file_folder: 2020 Archive  | Misc Folders  |   
+| :file_folder: 2022 Archive  | Calendar Invites Engineering Week and Holiday Shopping List |   
+| :file_folder: 2023 Activities and Resources  |  Office Hours Calendar Invite  |   
+| :file_folder: Codes and Standards Task Force  | ? Move to SET Internal SharePoint Site Document/C&S Task Force ?   |   
+| :file_folder: NEC  | ? Move to SET Internal SharePoint Site Document/NEC Site Page ?   |   
+| :file_folder: SET Internal SharePoint Site Documents  |  Files intended for use in SharePoint Site pages.  |   
+| :newspaper: 2023 March Office Hours .ics  | Calendar Invite   |   
+| :newspaper: CS Task Force - 2023.01.10b.jpg  | ? Move ?   |   
+| :newspaper: February 1st Engineering Office Hours.ics  | Calendar Invite   |   
+| :newspaper: Online Instructions - Version 1.3 - 2023-03-30.pdf  |  ? Dave Move ?  |   
+***
+## Q: Drive Archived Files
+The Q: drive is a networked drive shared by ULSE and is mapped to a PC as "NBKSTD_SHARE(\\Usnbkd201p)(Q:))."  This was used to share files within ULSE prior to the shift (2019/2020) to SharePoint and OneDrive. The engineering team uses the Q: drive folder ":file_folder: Engineering Team."  Denoted as "Q:\Engineering Team."  
+
+|**"Q: > Engineering Team" Subfolders**| Contents|  
+|:-----|:--------------|  
+| :file_folder: 2020 Strategic Plan and Initiatives   | 2020 Initiatives Slides (2 files) |  
+| :file_folder: Chris   | Projects and other info |  
+| :file_folder: Communications Plan Documents   |  Engineering Team Information for ULSE (5 files 2019/2020) |  
+| :file_folder: Decision Making Process   |  2019 New Standards Process  |  
+| :file_folder: Mercier   | 2020 Misc files - can move and delete folder |  
+| :file_folder: MSP  | MSP Info 2020 (3 pdfs) | 
+| :file_folder: Presentations   | NFPA/UL PPE and Dan Ryan - Case Western slides (2 files - 2019) |  
+| :file_folder: Teams Channel   |  NEC and PoE folders with files for use in Teams - (2 folders - 2020) |  
+| :file_folder: Tech Talk Presentations & Recordings   | Tech Talks #1, #2, and #3 Tech Talks - 2020  |   
+| :newspaper: STP-STD-Chair List 2020 04-01.xls   |    |  
 
 ***
 ## Glossary  
