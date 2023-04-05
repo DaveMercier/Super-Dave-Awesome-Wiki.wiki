@@ -19,6 +19,13 @@ The SharePoint/Teams file folders are located in SharePoint with access via Micr
 **The following is a WORK IN PROGRESS**  
 
 ## **Private Folders: "GRP.US.Standards Data Science & Engineering Team**"   
+
+<details>   
+<summary>Expand Section</summary>  
+
+***
+   
+**Private Folders: "GRP.US.Standards Data Science & Engineering Team**"   
 Folders under the root folder "Documents."  
 
 ### **Documents>**   
@@ -54,9 +61,18 @@ Folders under the root folder "Documents."
 | :file_folder: **Strategy Documents** | Data Science & Engineering Team Strategy slide deck (subfolder 2023)    |  
 | :file_folder: **Team Bios** | Slidedeck with Data Science & Engineering Team Bios (2023 March)|   
 
+</details> 
+
 ***
 
-### ULSE Access Folders: "UL Standards & Engagement"   
+## ULSE Access Folders: "UL Standards & Engagement"   
+<details>   
+<summary>Expand Section</summary>   
+
+***
+   
+**ULSE Access Folders: "UL Standards & Engagement"**   
+
 |**"Documents>Standards Engineering Team" Subfolders**| Contents|  
 |:-----|:--------------|  
 | :file_folder: 2019 Archive |  2019 Year in Review slide decks  |   
@@ -70,8 +86,18 @@ Folders under the root folder "Documents."
 | :newspaper: CS Task Force - 2023.01.10b.jpg  | ? Move ?   |   
 | :newspaper: February 1st Engineering Office Hours.ics  | Calendar Invite   |   
 | :newspaper: Online Instructions - Version 1.3 - 2023-03-30.pdf  |  ? Dave Move ?  |   
+
+</details>
+
 ***
-## Q: Drive Archived Files
+   
+### Q: Drive Archived Files   
+<details>
+<summary>Expand Section</summary>   
+
+***   
+
+**Q: Drive Archived Files**  
 The Q: drive is a networked drive shared by ULSE and is mapped to a PC as "NBKSTD_SHARE(\\Usnbkd201p)(Q:))."  This was used to share files within ULSE prior to the shift (2019/2020) to SharePoint and OneDrive. The engineering team uses the Q: drive folder ":file_folder: Engineering Team."  Denoted as "Q:\Engineering Team."  
 
 |**"Q: > Engineering Team" Subfolders**| Contents|  
@@ -85,7 +111,10 @@ The Q: drive is a networked drive shared by ULSE and is mapped to a PC as "NBKST
 | :file_folder: Presentations   | NFPA/UL PPE and Dan Ryan - Case Western slides (2 files - 2019) |  
 | :file_folder: Teams Channel   |  NEC and PoE folders with files for use in Teams - (2 folders - 2020) |  
 | :file_folder: Tech Talk Presentations & Recordings   | Tech Talks #1, #2, and #3 Tech Talks - 2020  |   
-| :newspaper: STP-STD-Chair List 2020 04-01.xls   |    |  
+| :newspaper: STP-STD-Chair List 2020 04-01.xls   |  STP Chair List  |  
+
+</details>
+
 
 ***
 ## Glossary  
