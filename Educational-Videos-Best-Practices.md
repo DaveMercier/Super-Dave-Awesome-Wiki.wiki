@@ -364,7 +364,7 @@ The following are general guidelines to remember when developing a video.
  
 **DaVinci Resolve Training**: https://www.blackmagicdesign.com/products/davinciresolve/training  
 * Training Videos: Introduction to Editing: Part 1 and 2 – Video and Project Files  
-* Training Books: The Beginner's Guide to DaVinci Resolve and The Editor's Guide to DaVinci Resolve (PDF and Project Files)   
+* Training Books: The Beginner's Guide to DaVinci Resolve and The Editor's Guide to DaVinci Resolve [(PDF and Project Files)](https://www.blackmagicdesign.com/products/davinciresolve/training#books "PDF and Project Files")   
 
 **Branding Resources**  
 * UL Standards & Engagement Brand Hub: https://hub.ul.com/new-brand-guidance-and-resources-ul-research-institutes-and-ul-standards-engagement   
