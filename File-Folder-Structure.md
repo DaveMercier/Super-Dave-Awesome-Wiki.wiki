@@ -18,13 +18,38 @@ The SharePoint/Teams file folders are located in SharePoint with access via Micr
 
 **The following is a WORK IN PROGRESS**  
 
-**Private: "GRP.US.Standards Data Science & Engineering Team**"   
-Folders under the root folder "Documents." 
+### **Private Folders: "GRP.US.Standards Data Science & Engineering Team**"   
+Folders under the root folder "Documents."  
+
+**Documents>**   
 > :file_folder: 2019 Initiatives: Single Excel File (Wil Template for 2019 Initiatives "Blank") Delete?   
 > :file_folder: Communications: Single Slidedeck (Wil Oct 2019) Move?  
-> :file_folder: General: Used for folders and files.  
+> :file_folder: **General**: Used for folders and files.  
 > :file_folder: Meeting Reports: Single Word Doc (Dave IAEI Oct 2019 Report) Move?   
 * Clean-up by removing inactive 2019 folders?
+
+  
+|**"Documents>General" Folders**| Contents|  
+|:-----|:--------------|  
+|:file_folder: **2022 Workflow** |  2022 Engineering Team Excel spreadsheet for weekly meetings.   |  
+| :file_folder: **2023 Workflow** | 2023 Engineering Team Excel spreadsheet for weekly meetings.   |  
+| :file_folder: **Articles** | Collection of industry-published articles. (1 file)   |
+| :file_folder: **Case Studies** | ULSE standard case studies (subfolders 2022 and 2023)  |
+| :file_folder: **Case Studies** | ULSE standard case studies (subfolders 2022 and 2023)  |  
+| :file_folder: **Clifton Strengths** | Individual team members Clifton Strength results.    |  
+| :file_folder: **Conferences & Travel Reports** | Team member reports (subfolders 2022 and 2023)   |  
+| :file_folder: **Engineering** | Team Files including team member folders (|30 subfolders)   |  
+| :file_folder: **Fact Sheets** | Fact Sheets for Safety Ecosystems   |  
+| :file_folder: **Global Impact Meetings** | Slidedecks from meetings (subfolders 2020, 2021, and 2022)     |  
+| :file_folder: **Horizontal Requirements** | Finalized horizontal requirement guidance reports (Authors: Schmid, Barbour, Dixon)  |  
+| :file_folder: **Landscape Analyses** |  2022 subfolder with Electrification and Net Zero     |  
+| :file_folder: **Meeting Slides & Notes** |  Monthly Team Meeting Slides and notes (subfolders 2019, 2020, 2021, 2022, and 2023)  |    
+| :file_folder: **Office Hour Presentations** | Slides and information for Office Hours (subfolders 2020, 2021, 2022, and 2023)  |  
+| :file_folder: **Onboarding** | Collection of documents used for onboarding (2022 subfolder)   |  
+| :file_folder: **Presentations & Templates** | ULSE PowerPoint Template    |  
+| :file_folder: **Strategy Documents** | Data Science & Engineering Team Strategy slide deck (subfolder 2023)    |  
+| :file_folder: **Team Bios** | Slidedeck with Data Science & Engineering Team Bios (2023 March)|   
+
 
 
 ***
