@@ -9,12 +9,14 @@ The SharePoint/Teams file folders are located in SharePoint with access via Micr
 * These files are only accessible to the Data Science & Engineering Team.
 * Access this directory via "Files" in our private Teams channel or in [SharePoint](https://ul.sharepoint.com/sites/GRPUSStandardsEngineeringTeam/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FGRPUSStandardsEngineeringTeam%2FShared%20Documents%2FGeneral&viewid=66aa5fd3%2D7cb9%2D4b33%2D8e8e%2Deb83d4b6c502).  
 * The root folder **"Documents"** and should only contain folders.   
-
+   
 **ULSE Access: "UL Standards & Engagement"**
  * These files are only accessible within ULSE.  
  * Access this directory via “Files” in our Teams channel under UL Standards & Engagment or in [Sharepoint](https://ul.sharepoint.com/sites/GRPNAStandardsDivision/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x012000C8296544DA620D45B090580C24DF17AA&id=%2Fsites%2FGRPNAStandardsDivision%2FShared%20Documents%2FStandards%20Engineering%20Team&viewid=971d11b8%2Dd21f%2D4201%2D81fe%2Db3051028a801).  
  * The **"Documents>Standards Engineering Team"** is our shared directory with ULSE.
  * The root folder **"Documents"** contains ULSE folders with files shared that are shared within ULSE. 
+
+***
 
 **The following is a WORK IN PROGRESS**  
 
@@ -91,7 +93,7 @@ Folders under the root folder "Documents."
 
 ***
    
-### Q: Drive Archived Files   
+## Q: Drive Archived Files   
 <details>
 <summary>Expand Section</summary>   
 
