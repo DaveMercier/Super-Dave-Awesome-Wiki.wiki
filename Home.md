@@ -13,22 +13,27 @@
 ***
 ***
 **Wiki Pages TOC**  _(alphabetical)_  
-* [Codes and Standards Relationship](https://github.com/DaveMercier/BETA/wiki/C%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bodes-and-Standards-Relationship)  
-* [Educational Videos Best Practices](https://github.com/DaveMercier/BETA/wiki/Educational-Videos-Best-Practices)  
-* [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards)  
-* [NEC](https://github.com/DaveMercier/BETA/wiki/NEC)
-* [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)  
-* [Online Instructions](https://github.com/DaveMercier/BETA/wiki/Online-Instructions)  
-* [SharePoint Engineering Site Best Practices](https://github.com/DaveMercier/BETA/wiki/SharePoint---Engineering-Site-Best-Practices) 
-* [Standards Dashboards for ULSE Standards Portfolio](https://github.com/DaveMercier/BETA/wiki/Standards-Dashboards-for-ULSE-Standards-Portfolio)  
-* [Standards Data Site](https://github.com/DaveMercier/BETA/wiki/Standards-Data-Site)  
-* [Tech Talks List](https://github.com/DaveMercier/BETA/wiki/Tech-Talks-List)  
-* [Using AI in Technical Writing](https://github.com/DaveMercier/BETA/wiki/Using-AI-in-Technical-Writing)
-* [Voltage Limits and Definitions](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions)  
-* [Wiki Markdown Notes](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes)  
-* [Wiki Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template)  
+1. [Home](https://github.com/DaveMercier/BETA/wiki)
+1. [C​​​​​​​odes and Standards Relationship](https://github.com/DaveMercier/BETA/wiki/C%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bodes-and-Standards-Relationship)
+1. [Educational Videos Best Practices](https://github.com/DaveMercier/BETA/wiki/Educational-Videos-Best-Practices)
+1. [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards)
+1. [File Folder Structure Job Aid](https://github.com/DaveMercier/BETA/wiki/File-Folder-Structure-Job-Aid)
+1. [File Naming Job Aid](https://github.com/DaveMercier/BETA/wiki/File-Naming-Job-Aid)
+1. [Job Aid Template](https://github.com/DaveMercier/BETA/wiki/Job-Aid-Template)
+1. [NEC](https://github.com/DaveMercier/BETA/wiki/NEC)
+1. [NEC Definitions](https://github.com/DaveMercier/BETA/wiki/NEC-Definitions)
+1. [Online Instructions](https://github.com/DaveMercier/BETA/wiki/Online-Instructions)
+1. [SharePoint Engineering Site Best Practices](https://github.com/DaveMercier/BETA/wiki/SharePoint---Engineering-Site-Best-Practices)
+1. [Standards Dashboards for ULSE Standards Portfolio](https://github.com/DaveMercier/BETA/wiki/Standards-Dashboards-for-ULSE-Standards-Portfolio)
+1. [Standards Data Site](https://github.com/DaveMercier/BETA/wiki/Standards-Data-Site)
+1. [Tech Talks List](https://github.com/DaveMercier/BETA/wiki/Tech-Talks-List)
+1. [Using AI in Technical Writing](https://github.com/DaveMercier/BETA/wiki/Using-AI-in-Technical-Writing)
+1. [Voltage Limits and Definitions](https://github.com/DaveMercier/BETA/wiki/Voltage-Limits-and-Definitions)
+1. [Wiki Markdown Notes](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes)
+1. [Wiki Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template)
 
 ***  
+
 **Quick Links --->**  
 * [About the Engineering Team Wiki "Home"](https://github.com/DaveMercier/BETA/wiki)  
 * ​​​​​​​[Codes and Standards Relationship](https://github.com/DaveMercier/BETA/wiki/C%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bodes-and-Standards-Relationship)  
