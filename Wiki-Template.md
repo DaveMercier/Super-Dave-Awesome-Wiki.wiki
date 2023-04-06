@@ -1,5 +1,6 @@
-**_Wiki Page Template_**
+**_Wiki Template - Job Aid_**
 ***
+# Template  
 This is a template for use in creating a new page in the wiki.  The first section should contain the following information. 
 
 1. **Download**: Provide what specific material is intended for download on the wiki page.
@@ -13,6 +14,7 @@ Using the following template, {} denotes information that should be inserted bet
 
 ***
 ***
+# Example  
 _**Introductory Information:** As shown below, the introductory information should be between a single line and a double line._
 ***
 _**​​​​Download the {describe the item featured to be downloaded or reference site} ({type of file(s)}):**_ ​​​​{file or site link [display text]\(URL)\}
@@ -22,7 +24,7 @@ _**Purpose:**_ This document was developed {for who, when and why}.
 _**Use**_: This document is for internal use only! 
 
 _**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
-
+***
 ***
 _**Additional Resources:**_
  * **Standards Data Glossary**: These definitions are also included in the [Standards Data Glossary](https://standardsdata.ul.org/glossary) search page. When searching for a term such as "wet location" the search will provide results from ULSE's standards portfolio and the NEC.  
@@ -33,5 +35,6 @@ and [UL Definitions Impacted by 2023 NEC Changes](https://ul.sharepoint.com/:b:/
 * **NFPA Definitions**: A complete list of NFPA definitions (2021) is available via this [link](https://www.nfpa.org/~/media/Files/Codes%20and%20standards/Glossary%20of%20terms/glossary_of_terms_2021.ashx).
 ***
 ***
-This area is the body of the wiki page to provide information that would be helpful to the reader.
-The page can be linked to from the SharePoint site as a source of additional information on a subject.  
+_**Additional Information:**_  
+* This area is the body of the wiki page to provide information that would be helpful to the reader.
+* The page can be linked from the SharePoint site as a source of additional information on a subject.  
