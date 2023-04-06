@@ -18,9 +18,14 @@
  * [**Engineering Team**](https://ul.sharepoint.com/sites/Standards2/SitePages/Standards-Engineering-Team.aspx)
 
 **-- Engineering Team Job Aids ---**  
- * [Wiki Page Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template)
- * [How to Markdown a Wiki Doc](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes "Cheat Sheet")  
- * [Job Aid Template](https://github.com/DaveMercier/BETA/wiki/Job-Aid-Template "Job Aid Template")  
- * [Educational Videos Best Practices](https://github.com/DaveMercier/BETA/wiki/Educational-Videos-Best-Practices)  
+ * -- Creating and Editing a Wiki Page --  
+ * [Wiki Page Creation Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template)
+ * [How to Markdown a Wiki Page](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes "Cheat Sheet")  
+ * [How to Markdown a Wiki Page](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes "Cheat Sheet") 
+ * -- Managing Files in the Engineering Team --
+ * [File Folder Structure Job Aid](https://github.com/DaveMercier/BETA/wiki/File-Folder-Structure-Job-Aid)
+ * [File Naming Job Aid](https://github.com/DaveMercier/BETA/wiki/File-Naming-Job-Aid) 
  * [SharePoint Engineering Site Best Practices](https://github.com/DaveMercier/BETA/wiki/SharePoint---Engineering-Site-Best-Practices)  
+ * -- Miscellaneous --
+ * [Educational Videos Best Practices](https://github.com/DaveMercier/BETA/wiki/Educational-Videos-Best-Practices)  
  * [Using AI in Technical Writing](https://github.com/DaveMercier/BETA/wiki/Using-AI-in-Technical-Writing)
