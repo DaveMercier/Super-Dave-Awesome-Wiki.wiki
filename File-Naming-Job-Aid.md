@@ -6,7 +6,7 @@ Consistent file naming is important for the engineering team because it helps wi
 
 There are a few things to remember when naming files within the engineering team. 
 
- - **File names should be descriptive.** They should accurately reflect the file's content so that team members can easily identify what it is.   
+ - **File names should be descriptive.** They should accurately reflect the file's content so that team members can quickly identify what it is.   
  - **File names should be consistent**. This means using the same naming convention for all files so that team members know what to expect.
  - **File names should be unique.** This means avoiding duplicate file names so that team members can easily find the needed files.
 
@@ -16,21 +16,21 @@ This job aid is intended to create a consistent file naming convention for the e
 
 The following is considered best practice for naming files within the engineering team. Using a consistent naming convention will make finding files easier for team members.  
 
-  * **Subject**: Use a brief, descriptive subject line that accurately reflects the file's content.  
-  * **Version number**: If you create multiple file versions, include a version number in the file name. This will help you keep track of which version is the most recent. How often the version number changes is left up to the author.  This approach provides information on both the chronological order of the document and its stage of development.  
+  * **Subject**: Use a short, descriptive subject line that accurately reflects the file's content.  
+  * **Version number**: Include a version number in the file name. This will help you keep track of which version is the most recent. How often the version number changes is left up to the author. This approach provides information on both the chronological order of the document and its stage of development.  
   * **Date**: Use the full date in the format YYYY-MM-DD. This will help you keep files organized chronologically when sorting.  
-  * **Authors Initials**: If others in the team are working on similar projects, adding the author's initials in the filename can be helpful.  Typically the initials are added at the end of the file name. This convention helps to keep files organized by grouping together files with the same author initials and maintaining alphabetical order based on the rest of the filename.   
+  * **Authors Initials**: If others in the team are working on similar projects, adding the author's initials in the filename can be helpful. Typically the initials are added at the end of the file name. This convention helps to keep files organized by grouping files with the same author initials and maintaining alphabetical order based on the rest of the filename.   
 
 **Examples**: 
  
 **Working Document:**  
- * **Widget.docx** - This format is used when sharing a document with team members and is not renamed until published eliminating the need to re-share renamed document with team members.
+ * **Widget.docx** - This format is used when sharing a document with team members and is only renamed once published eliminating the need to re-share renamed document with team members.
  
 **Manual Backups of Working Documents:** 
-  * **Widget_v0.2_2023-02-02.docx** - OneDrive saves incremental file versions while editing.  Use this format if you would like to save your own backup versions.  This version uses the same format as the published document.
+  * **Widget_v0.2_2023-02-02.docx** - OneDrive saves incremental file versions while editing. Use this format if you would like to save your own backup versions. This version uses the same format as the published document.
   
 **Published Document:** 
- * **Widget_v1.0_2023-01-01.pdf** The name for a final report should denote a clear subject, the version, and the date published. Note that the working file, such as Word (docx),  used to create the pdf should have the same name.  The filename subject may be changed from the working document if needed.
+ * **Widget_v1.0_2023-01-01.pdf** - The name for a final report should denote a clear subject, the version, and the date published. Note that the working file, such as Word (docx),  used to create the pdf should have the same name. The filename subject may be changed from the working document if needed.
  
 ## Conclusion  
 
@@ -40,10 +40,10 @@ By following these best practices, you can create clear, concise, and accurate f
 
 Here are some additional tips for naming files:
 
-* **Use a naming convention that makes sense for you.** The most important thing is to use a naming convention that makes sense for you and the other people who will be using your files. There is no one right way to name files, so find a system that works for you and stick with it. 
+* **Use a naming convention that makes sense for the team.** The most important thing is to use a naming convention that makes sense for you and the team members using your files. This job aid provides best practices and can be altered for specific situations. Ultimately, a naming convention aims to make it easy to find and identify files and minimize confusion or errors caused by inconsistent or unclear file names.  
 * **Use clear and concise file names**. Avoid using jargon or abbreviations that may not be familiar to everyone. The goal is to make it easy for people to understand what the file contains without having to open it.  
 * **Use relevant file names.** The file name should accurately reflect the content of the file. This will help team members find the files they need quickly and easily.  
-* **Use accurate file names.** Ensure the file name is up-to-date and reflects the current content of the file. This will help ensure that team members are using the most recent version of a file.  The final published version will often have a new "more" accurate file name than the working copy file name.  
+* **Use accurate file names.** Ensure the file name is up-to-date and reflects the current content of the file. This will help ensure that team members are using the most recent version of a file. The final published version will often have a new "more" accurate file name than the working copy file name.  
 
 ### Examples of Good File Names
 
