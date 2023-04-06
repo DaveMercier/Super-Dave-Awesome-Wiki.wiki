@@ -20,6 +20,7 @@ The following is considered best practice for naming files within the engineerin
   * **Version number**: Include a version number in the file name. This will help you keep track of which version is the most recent. How often the version number changes is left up to the author. This approach provides information on both the chronological order of the document and its stage of development.  
   * **Date**: Use the full date in the format YYYY-MM-DD. This will help you keep files organized chronologically when sorting.  
   * **Authors Initials**: If others in the team are working on similar projects, adding the author's initials in the filename can be helpful. Typically the initials are added at the end of the file name. This convention helps to keep files organized by grouping files with the same author initials and maintaining alphabetical order based on the rest of the filename.   
+  * **Underscores or Spaces**: It is up to the individual team member's personal preference whether to use underscores or spaces in a filename. However, it is important to be consistent and not mix them within a filename.
 
 **Examples**: 
  
