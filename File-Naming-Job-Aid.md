@@ -41,6 +41,7 @@ By following these best practices, you can create clear, concise, and accurate f
 
 Here are some additional tips for naming files:
 
+* **Consistency counts** Naming conventions should be consistent. By staying consistent, the team will know what to look for and all the files will be neatly organized when you sort them.   
 * **Use a naming convention that makes sense for the team.** The most important thing is to use a naming convention that makes sense for you and the team members using your files. This job aid provides best practices and can be altered for specific situations. Ultimately, a naming convention aims to make it easy to find and identify files and minimize confusion or errors caused by inconsistent or unclear file names.  
 * **Use clear and concise file names**. Avoid using jargon or abbreviations that may not be familiar to everyone. The goal is to make it easy for people to understand what the file contains without having to open it.  
 * **Use relevant file names.** The file name should accurately reflect the content of the file. This will help team members find the files they need quickly and easily.  
