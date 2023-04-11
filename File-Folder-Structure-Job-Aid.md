@@ -37,7 +37,7 @@ Folders under the root folder "Documents."
 |**"Documents>" Subfolders** | Contents |   
 |:-----|:-----------|   
 | :file_folder: **General**  |  Used for folders and files.  |  
-| The following folders were moved | The contents were moved and not deleted.  | 
+| **The following folders were moved** | **The contents were moved and not deleted.**  | 
 | :file_folder: 2019 Initiatives | Single Excel File (Wil Template for 2019 Initiatives "Blank") Delete? |  
 | :file_folder: Communications | Single Slidedeck (Wil Oct 2019) Move?  |  
 | :file_folder: Meeting Reports|  Moved and Deleted Single Word Doc (Dave IAEI Oct 2019 Report) |  
