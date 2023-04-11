@@ -111,7 +111,7 @@ The Q: drive is a networked drive shared by ULSE and is mapped to a PC as "NBKST
 | :file_folder: MSP  | MSP Info 2020 (3 pdfs) | 
 | :file_folder: Presentations   | NFPA/UL PPE and Dan Ryan - Case Western slides (2 files - 2019) |  
 | :file_folder: Teams Channel   |  NEC and PoE folders with files for use in Teams - (2 folders - 2020) |  
-| :file_folder: Tech Talk Presentations & Recordings   | Tech Talks #1, #2, and #3 Tech Talks - 2020  |   
+| :file_folder: Tech Talk Presentations & Recordings   | Tech Talks #1, #2, and #3 - 2020  |   
 | :newspaper: STP-STD-Chair List 2020 04-01.xls   |  STP Chair List  |  
 
 </details>
