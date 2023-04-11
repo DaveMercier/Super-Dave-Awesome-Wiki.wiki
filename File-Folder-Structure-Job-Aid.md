@@ -48,7 +48,6 @@ Folders under the root folder "Documents."
 | :file_folder: **2023 Workflow** | 2023 Engineering Team Excel spreadsheet for weekly meetings.   |  
 | :file_folder: **Articles** | Collection of industry-published articles. (1 file)   |
 | :file_folder: **Case Studies** | ULSE standard case studies (subfolders 2022 and 2023)  |
-| :file_folder: **Case Studies** | ULSE standard case studies (subfolders 2022 and 2023)  |  
 | :file_folder: **Clifton Strengths** | Individual team members Clifton Strength results.    |  
 | :file_folder: **Conferences & Travel Reports** | Team member reports (subfolders 2022 and 2023)   |  
 | :file_folder: **Engineering** | Team Files including team member folders (>30 subfolders)   |  
