@@ -9,6 +9,8 @@ _**Contact**_: Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") f
 > * **You** are the subject matter expert.
 > * **You** understand the needs of the intended audience.
 > * **You** know how the information will be applied by your audience.
+
+_**References:**_ [Can artificial intelligence help for scientific writing?](https://ccforum.biomedcentral.com/articles/10.1186/s13054-023-04380-2#:~:text=ChatGPT%20is%20already%20able%20to,of%20a%20paper%20%5B2%5D. "Website")
 ***
 ***
 **If you're experiencing writer's block**, here are a few ways that AI chat might be able to help:
