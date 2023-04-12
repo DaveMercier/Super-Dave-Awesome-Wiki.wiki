@@ -37,9 +37,9 @@ Folders under the root folder "Documents."
 |**"Documents>" Subfolders** | Contents |   
 |:-----|:-----------|   
 | :file_folder: **General**  |  Used for folders and files.  |  
-| **The following folders were moved** | **The contents were moved and not deleted.**  | 
-| :file_folder: 2019 Initiatives | Single Excel File (Wil Template for 2019 Initiatives "Blank") Delete? |  
-| :file_folder: Communications | Single Slidedeck (Wil Oct 2019) Move?  |  
+| **The following folders were moved on 2023/04/10** | **The contents were moved and not deleted.**  | 
+| :file_folder: 2019 Initiatives | Single Excel File (Wil Template for 2019 Initiatives "Blank") |  
+| :file_folder: Communications | Single Slidedeck (Wil Oct 2019) |  
 | :file_folder: Meeting Reports|  Moved and Deleted Single Word Doc (Dave IAEI Oct 2019 Report) |  
 
 ### Documents>General  
@@ -81,13 +81,14 @@ Folders under the root folder "Documents."
 | :file_folder: 2020 Archive  | Misc Folders  |   
 | :file_folder: 2022 Archive  | Calendar Invites Engineering Week and Holiday Shopping List |   
 | :file_folder: 2023 Activities and Resources  |  Office Hours Calendar Invite  |   
-| :file_folder: Codes and Standards Task Force  | ? Move to SET Internal SharePoint Site Document/C&S Task Force ?   |   
-| :file_folder: NEC  | ? Move to SET Internal SharePoint Site Document/NEC Site Page ?   |   
 | :file_folder: SET Internal SharePoint Site Documents  |  Files intended for use in SharePoint Site pages.  |   
 | :newspaper: 2023 March Office Hours .ics  | Calendar Invite   |   
-| :newspaper: CS Task Force - 2023.01.10b.jpg  | ? Move ?   |   
 | :newspaper: February 1st Engineering Office Hours.ics  | Calendar Invite   |   
-| :newspaper: Online Instructions - Version 1.3 - 2023-03-30.pdf  |  ? Dave Move ?  |   
+| **The following were moved on 2023/04/12 ----------------**| **-------------------------------------**  |
+| :file_folder: Codes and Standards Task Force  | Moved to SET Internal SharePoint Site- Document/C&S Task Force  |   
+| :file_folder: NEC  | Moved to SET Internal SharePoint Site - Document/NEC Site Page   |   
+| :newspaper: CS Task Force - 2023.01.10b.jpg  | Moved   |  
+| :newspaper: Online Instructions - Version 1.3 - 2023-03-30.pdf  |  Dave Moved  |   
 
 </details>
 
