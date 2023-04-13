@@ -1,5 +1,5 @@
 ***
-​​​​**Download:** Download the Electrical Safety Ecosystem (pdf) via _-- Available when approved ---_.  
+​​​​**Download:** Download the Electrical Safety Ecosystem: [Electrical Safety Fact Sheet](https://ul.sharepoint.com/:b:/r/sites/GRPNAStandardsDivision/Shared%20Documents/Standards%20Engineering%20Team/SET%20Internal%20SharePoint%20Site%20Documents/Electrical%20Safety%20Site%20Page/2023_Electrical-Safety-Fact-Sheet_030123_002_b.pdf?csf=1&web=1&e=LV5DNL) (2023/03) (pdf).  
 
 **Purpose:** The electrical safety ecosystem was developed to identify the risks associated with using electricity.  This safety ecosystem will be used for guidance when developing and updating ULSE standards that address electrical safety.
 
