@@ -16,6 +16,12 @@ The SharePoint/Teams file folders are located in SharePoint with access via Micr
  * The **"Documents>Standards Engineering Team"** is our shared directory with ULSE.
  * The root folder **"Documents"** contains ULSE folders with files shared that are shared within ULSE. 
 
+## "Q: Drive" Archived Files: 
+The Q: Drive acts as the central archive for published and finalized work produced by the team. Archiving to the Q: Drive establishes an enduring, organized digital footprint of the team's work. Please provide suggestions or areas for improvement in the knowledge archiving process.   
+ * The Q: drive is a networked drive shared by ULSE and is mapped to a PC as "NBKSTD_SHARE(\\Usnbkd201p)(Q:))."    
+ * This was used to share files within ULSE before the shift in 2019/2020 to SharePoint and OneDrive.   
+ * The engineering team uses the Q: drive folder ":file_folder: Engineering Team."  Denoted as "Q:\Engineering Team."   
+***
 ***
 
 **The following is a WORK IN PROGRESS**  
