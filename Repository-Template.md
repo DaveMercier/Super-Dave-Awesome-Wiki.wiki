@@ -1,16 +1,16 @@
-**_Wiki Template - Job Aid_**
+**_Knowledge Repository Template - Job Aid_**
 ***
-# Template  
-This is a template for use in creating a new page in the wiki.  The first section should contain the following information. 
+# Repository Template  
+This is a template for use in creating a new page in the Repository.  The first section should contain the following information. 
 
-1. **Download**: Provide what specific material is intended for download on the wiki page.
+1. **Download**: Provide what specific material is intended for download on the Repository page.
 2. **Purpose**: Provide the reader with the purpose of the information provided and the intended use of the download.
 3. **Use**: Can this document be used internally only or externally?  If external, what are the conditions of use? 
 4. **Primary Contact**: Add your contact information here, such as Contact [Dave Mercier](mailto:dave.mercier@UL.org "Email Dave") for additional information.
 5. **Additional Resources**:  If other resources are related to the subject, provide links to those resources.
-6. **Additional Information**: The wiki page is dedicated to capturing "additional information."  Include the additional information here or elsewhere on the page, or both.
+6. **Additional Information**: The Repository page is dedicated to capturing "additional information."  Include the additional information here or elsewhere on the page or both.
 
-Using the following template, {} denotes information that should be inserted between the {}.  There is flexibility in using the template.  The layout for each page should be similar for the reader's ease of use to easily scan wiki pages for information.   
+Using the following template, {} denotes information that should be inserted between the {}.  There is flexibility in using the template.  The layout for each page should be similar for the reader's ease of use to easily scan Repository pages for information.   
 
 ***
 ***
