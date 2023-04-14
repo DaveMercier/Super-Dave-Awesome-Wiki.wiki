@@ -18,10 +18,10 @@
  * [**Engineering Team**](https://ul.sharepoint.com/sites/Standards2/SitePages/Standards-Engineering-Team.aspx)
 
 **-- Engineering Team Job Aids ---**  
- * -- Creating and Editing a Wiki Page --  
- * [Wiki Page Creation Template](https://github.com/DaveMercier/BETA/wiki/Wiki-Template)
- * [Wiki Job Aid Creation Template](https://github.com/DaveMercier/BETA/wiki/Job-Aid-Template)
- * [How to Markdown a Wiki Page](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes "Cheat Sheet") 
+ * -- Creating and Editing a Repository Page --  
+ * [Repository Page Creation Template](https://github.com/DaveMercier/BETA/wiki/Repository-Template)
+ * [Repository Job Aid Creation Template](https://github.com/DaveMercier/BETA/wiki/Job-Aid-Template)
+ * [How to Markdown a Repository Page](https://github.com/DaveMercier/BETA/wiki/Wiki-Markdown-Notes "Cheat Sheet") 
  * -- Managing Files in the Engineering Team --
  * [File Folder Structure Job Aid](https://github.com/DaveMercier/BETA/wiki/File-Folder-Structure-Job-Aid)
  * [File Naming Job Aid](https://github.com/DaveMercier/BETA/wiki/File-Naming-Job-Aid) 
