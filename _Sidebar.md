@@ -1,5 +1,5 @@
 ### **Quick Links --->**
-* [About the Engineering Team Wiki "Home"](https://github.com/DaveMercier/BETA/wiki)
+* [About the Engineering Team Knowledge Repository "Home"](https://github.com/DaveMercier/BETA/wiki)
 * ​​​​​​​[Codes and Standards Relationship](https://github.com/DaveMercier/BETA/wiki/C%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bodes-and-Standards-Relationship)
 * [Electrical Safety in Standards](https://github.com/DaveMercier/BETA/wiki/Electrical-Safety-in-Standards) 
 * [NEC](https://github.com/DaveMercier/BETA/wiki/NEC)
