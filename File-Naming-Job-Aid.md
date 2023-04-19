@@ -17,9 +17,10 @@ This job aid is intended to create a consistent file naming convention for the e
 The following is considered best practice for naming files within the engineering team. Using a consistent naming convention will make finding files easier for team members.  
 
   * **Subject**: Use a short, descriptive subject line that accurately reflects the file's content.  
-  * **Version number**: Include a version number in the file name. This will help you keep track of which version is the most recent. How often the version number changes is left up to the author. This approach provides information on both the chronological order of the document and its stage of development.  
-  * **Date**: Use the full date in the format YYYYMMDD or YYYY-MM-DD. This will help you keep files organized chronologically when sorting.  
-  * **Authors Initials**: If others in the team are working on similar projects, adding the author's initials in the filename can be helpful. Typically the initials are added at the end of the file name. This convention helps to keep files organized by grouping files with the same author initials and maintaining alphabetical order based on the rest of the filename.   
+  * **Version Number**: Include a version number in the file name. This will help you keep track of which version is the most recent. How often the version number changes is left up to the author. This approach provides information on the document's chronological order and its stage of development. 
+  * **Revision Number**: When tracking small document changes is needed, it is advisable to use revision numbering in the "v1r3" format rather than "v1.3". This format offers greater precision and simplifies change tracking over time. It is also essential to avoid using periods (.) in file names to prevent potential incompatibilities with certain file systems.
+  * **Date**: Use the full date in the format YYYY-MM-DD or YYYYMMDD. This will help you keep files organized chronologically when sorting multiyear file names.  
+  * **Authors Initials**: If others in the team are working on similar projects, adding the author's initials in the filename can be helpful. Typically the initials are added at the end of the file name before the date. This convention helps to keep files organized by grouping files with the same author initials and maintaining alphabetical order based on the rest of the filename.   
   * **Underscores or Spaces**: It is up to the individual team member's preference to use underscores or spaces in a filename. However, it is important to be consistent and not mix them within a filename. Underscores are preferred if the file is linked in SharePoint or the Repository; web environments translate spaces and render a space as  “%20”.  For example, “My File Name.doc” would appear online in the URL as “My%20File%20Name.doc”.   
 
 **Examples**: 
@@ -28,10 +29,10 @@ The following is considered best practice for naming files within the engineerin
  * **Widget.docx** - This format is used when sharing a document with team members and is only renamed once published eliminating the need to re-share renamed document with team members.
  
 **Manual Backups of Working Documents:** 
-  * **Widget_v0.2_2023-02-02.docx** - OneDrive saves incremental file versions while editing. Use this format if you would like to save your own backup versions. This version uses the same format as the published document.
+  * **Widget_v0_r2_2023-02-02.docx** - OneDrive saves incremental file versions while editing. Use this format if you would like to save your own backup versions. This version uses the same format as the published document.
   
 **Published Document:** 
- * **Widget_v1.0_2023-01-01.pdf** - The name for a final report should denote a clear subject, the version, and the date published. Note that the working file, such as Word (docx), used to create the pdf should have the same name. The filename subject may be changed from the working document if needed.
+ * **Widget_v1_r0_2023-04-04.pdf** - The name for a final report should denote a clear subject, the version, and the date published. Note that the working file, such as Word (docx), used to create the pdf should have the same name. The filename subject may be changed from the working document if needed.
  
 ## Conclusion  
 
@@ -52,7 +53,7 @@ Here are some additional tips for naming files:
 * Project_X_ Proposal_2023-02-25.docx   
 * BudgetReport_Q1_2023.xlsx   
 * MeetingNotes_CDM_2023-03-01.pdf   
-* ABC_Project_v1.2_2023-04-01.pdf 
+* ABC_Project_v1_r2_2023-04-01.pdf 
 
 ### Examples of Bad File Names  
 
