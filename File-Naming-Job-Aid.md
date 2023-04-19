@@ -49,7 +49,9 @@ Here are some additional tips for naming files:
 * **Use a naming convention that makes sense for the team.** The most important thing is to use a naming convention that makes sense for you and the team members using your files. This job aid provides best practices and can be altered for specific situations. Ultimately, a naming convention aims to make it easy to find and identify files and minimize confusion or errors caused by inconsistent or unclear file names.  
 * **Use clear and concise file names**. Avoid using jargon or abbreviations that may not be familiar to everyone. The goal is to make it easy for people to understand what the file contains without having to open it.  
 * **Use relevant file names.** The file name should accurately reflect the content of the file. This will help team members find the files they need quickly and easily.  
-* **Use accurate file names.** Ensure the file name is up-to-date and reflects the current content of the file. This will help ensure that team members are using the most recent version of a file. The final published version will often have a new "more" accurate file name than the working copy file name.  
+* **Use accurate file names.** Ensure the file name is up-to-date and reflects the current content of the file. This will help ensure that team members are using the most recent version of a file. The final published version will often have a new "more" accurate file name than the working copy file name.   
+* **Name Revision when editing a team member's file.** If the file is a "non-shared" file, add your initials to the end of the file name to differentiate it from the sent file. This will help prevent confusion and ensure that everyone is working on the same file version.  For example, 
+project_report_v1_r2_jdoe.pdf indicates that this is the second revision of a PDF report for a project named "project" that was edited by John Doe.  
 
 ### Examples of Good File Names
 
