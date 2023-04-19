@@ -10,7 +10,7 @@ There are a few things to remember when naming files within the engineering team
  - **File names should be consistent**. This means using the same naming convention for all files so that team members know what to expect.
  - **File names should be unique.** This means avoiding duplicate file names so that team members can easily find the needed files.
 
-This job aid is intended to create a consistent file naming convention for the engineering team that works for the team and provide documentation for the naming convention so everyone knows what to use. 
+This job aid provides a consistent file naming convention for the engineering team. This will help to ensure that all files are named in a clear and consistent way, making them easier to find and manage. It is important to note that you may need to adjust these guidelines to fit specific needs.
 
 ## Engineering Team Best Practices  
 
