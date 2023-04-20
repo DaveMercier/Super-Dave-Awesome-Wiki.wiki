@@ -16,26 +16,29 @@ This job aid provides a consistent file naming convention for the engineering te
 
 The following is considered best practice for naming files within the engineering team. Using a consistent naming convention will make finding files easier for team members.  
 
-> **_Example_: Subject_v1_r3_CDM_2023-04-017.docx**  
+> **_Example_: MyFileName_v1r3_CDM_2023-04-17.docx**  
 
   * **Subject**: Use a short, descriptive subject line that accurately reflects the file's content.  
   * **Version Number**: Include a version number in the file name. This will help you keep track of which version is the most recent. How often the version number changes is left up to the author. This approach provides information on the document's chronological order and its stage of development. 
   * **Revision Number**: When tracking small document changes is needed, it is advisable to use revision numbering in the "v1r3" format rather than "v1.3". This format offers greater precision and simplifies change tracking over time. It is also essential to avoid using periods (.) in file names to prevent potential incompatibilities with certain file systems.
   * **Authors Initials**: If others in the team are working on similar projects, adding the author's initials in the filename can be helpful. Typically the initials are added at the end of the file name before the date. This convention helps to keep files organized by grouping files with the same author initials and maintaining alphabetical order based on the rest of the filename.   
   * **Date**: Use the full date in the format YYYY-MM-DD or YYYYMMDD. This will help you keep files organized chronologically when sorting multiyear file names.  
-  * **File Type:**: The file type is typically automatically added by the software/app used to create the file. In the example ".docx" denotes a Microsoft Word file.    
-  * **Underscores/Spaces**: Underscores are preferred if the file is linked in SharePoint or the Repository; web environments translate spaces as “%20”.  For example, “My File Name.doc” would appear online in the URL as “My%20File%20Name.doc”.  It is up to the individual team member's preference to use underscores or spaces in a filename. However, it is important to be consistent and not mix them within a filename.    
+    * The date is typically included at the beginning of a file name for monthly meetings. This helps to keep files grouped together for each meeting date. For example, all of April 4, 2023, monthly meeting files could be stored in a folder named 2023-04-04 monthly-meeting.  
+    * For published documents, the date is typically included at the end of the file name. This helps to identify the document's publication date and keep track of changes over time. For example, a file named MyFileName_v1r0_JHD_2023-04-04.pdf would be a published document that was created by John Doe on April 4, 2023.  
+
+  * **File Type:**: The file type is typically automatically added by the software/app used to create the file. In the example, ".docx" denotes a Microsoft Word file.    
+  * **Underscores/Spaces**: When naming files, individual team members are free to use underscores or spaces, whichever they prefer. However, it is best to use underscores for consistency when posting, publishing, or archiving files. This is because spaces are represented as "%20" in SharePoint URLs, making them difficult to read. For example, the file name "My File Name.txt" would appear as "My%20File%20Name.txt" in a URL.      
 
 **Examples**: 
  
 **Working Document:**  
- * **Subject.docx** - This format is used when sharing a document with team members and is only renamed once published eliminating the need to re-share renamed document with team members.
+ * **MyFileName.docx** - This format is used when sharing a document with team members and is only renamed once published eliminating the need to re-share renamed document with team members.
  
 **Manual Backups of Working Documents:** 
-  * **Subject_v0_r2_2023-02-02.docx** - OneDrive saves incremental file versions while editing. Use this format if you would like to save your own backup versions. This version uses the same format as the published document.
+  * **MyFileName_v0r2_2023-02-02.docx** - OneDrive saves incremental file versions while editing. Use this format if you would like to save your own backup versions. This version uses the same format as the published document.
   
 **Published Document:** 
- * **Subject_v1_r0_2023-04-04.pdf** - The name for a final report should denote a clear subject, the version, and the date published. Note that the working file, such as Word (docx) used to create the pdf, should have the same name. The filename subject may be changed from the working document if needed.
+ * **MyFileName_v1r0_2023-04-04.pdf** - The name for a final report should denote a clear subject, the version, and the date published. Note that the working file, such as Word (docx) used to create the pdf, should have the same name. The filename subject may be changed from the working document if needed.
  
 ## Conclusion  
 
@@ -58,7 +61,7 @@ project_report_v1_r2_jdoe.pdf indicates that this is the second revision of a PD
 * Project_X_ Proposal_2023-02-25.docx   
 * BudgetReport_Q1_2023.xlsx   
 * MeetingNotes_CDM_2023-03-01.pdf   
-* ABC_Project_v1_r2_2023-04-01.pdf 
+* ABC_Project_v1r2_2023-04-01.pdf 
 
 ### Examples of Bad File Names  
 
