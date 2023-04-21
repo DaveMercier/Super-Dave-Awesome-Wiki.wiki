@@ -1,26 +1,37 @@
 ***
-# File Folder Structure - Engineering Team Job Aid
-The following is a guide for the engineering teams' SharePoint file folder structure. You may need to adjust it to fit specific needs. However, it should provide a good starting point for creating/maintaining a folder structure that will help keep our shared files organized and easy to use.  
+# File Folder Structure Guide for Engineering Team
 
-## SharePoint/Teams Folders:
-The SharePoint/Teams file folders are located in SharePoint with access via Microsoft Teams.  There is a private directory for the Standards Data Science & Engineering Team and a "public" Standards Engineering Team directory that anyone in ULSE can access.  Note that the terms "directories" and "folders" are used interchangeably.
+This guide provides a general overview of how to create and maintain a file folder structure for the engineering team. The specific folder structure will vary depending on the needs of the team, but this guide should provide a good starting point.
 
-**Private: "GRP.US.Standards Data Science & Engineering Team**"   
+## Private Locations
+Private Collaboration Files are essential for efficient collaboration within an engineering team. OneDrive and SharePoint provide dedicated folders for storing and managing these files.  
+
+**OneDrive**   
+OneDrive is a cloud-based storage service that allows users to store files online and access them from anywhere. Files stored in OneDrive can be shared with other users, and changes made to files in OneDrive are automatically synced to all devices.  
+
+**SharePoint Folder**   
+**"GRP.US.Standards Data Science & Engineering Team**" is the private collaboration folder in SharePoint/Teams with access only to the data science & engineering team.    
 * These files are only accessible to the Data Science & Engineering Team.
 * Access this directory via "Files" in our private Teams channel or in [SharePoint](https://ul.sharepoint.com/sites/GRPUSStandardsEngineeringTeam/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FGRPUSStandardsEngineeringTeam%2FShared%20Documents%2FGeneral&viewid=66aa5fd3%2D7cb9%2D4b33%2D8e8e%2Deb83d4b6c502).  
-* The root folder **"Documents"** and should only contain folders.   
-   
-**ULSE Access: "UL Standards & Engagement"**
- * These files are only accessible within ULSE.  
+* The root folder  is **"Documents"** and should only contain folders.   
+
+## Public Locations (ULSE)  
+
+**SharePoint Folder**  
+**"UL Standards & Engagement"** is the public SharePoint/Teams folder for the Engineering Team that anyone in ULSE can access.  This folder should be used when ULSE may need access to the file and for all files that have been published.     
+
+ * These files are only accessible only within ULSE.  
  * Access this directory via “Files” in our Teams channel under UL Standards & Engagment or in [Sharepoint](https://ul.sharepoint.com/sites/GRPNAStandardsDivision/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x012000C8296544DA620D45B090580C24DF17AA&id=%2Fsites%2FGRPNAStandardsDivision%2FShared%20Documents%2FStandards%20Engineering%20Team&viewid=971d11b8%2Dd21f%2D4201%2D81fe%2Db3051028a801).  
  * The **"Documents>Standards Engineering Team"** is our shared directory with ULSE.
- * The root folder **"Documents"** contains ULSE folders with files shared that are shared within ULSE. 
+ * The root folder **"Documents"** contains ULSE folders with files shared within ULSE. 
 
-## "Q: Drive" Archived Files: 
-The Q: Drive acts as the central archive for published and finalized work produced by the team. Archiving to the Q: Drive establishes an enduring, organized digital footprint of the team's work. Please provide suggestions or areas for improvement in the knowledge archiving process.   
+**Archive Location**  
+The **Q: Drive** acts as the central archive for published and finalized work produced by the team and is accessible to anyone within ULSE. Archiving to the Q: Drive establishes an enduring, organized digital footprint of the team's work. This was used to share files within ULSE before the shift in 2019/2020 to SharePoint and OneDrive.  
+    
  * The Q: drive is a networked drive shared by ULSE and is mapped to a PC as "NBKSTD_SHARE(\\Usnbkd201p)(Q:))."    
- * This was used to share files within ULSE before the shift in 2019/2020 to SharePoint and OneDrive.   
  * The engineering team uses the Q: drive folder ":file_folder: Engineering Team."  Denoted as "Q:\Engineering Team."   
+ * PDF/A is the preferred archive file type to ensure the long-term readability and accessibility of engineering documents. This format helps preserve the document's integrity and authenticity over time by embedding all necessary information within the PDF/A file.
+
 ***
 ***
 
@@ -122,8 +133,9 @@ The Q: drive is a networked drive shared by ULSE and is mapped to a PC as "NBKST
 | :file_folder: Tech Talk Presentations & Recordings   | Tech Talks #1, #2, and #3 - 2020  |   
 | :newspaper: STP-STD-Chair List 2020 04-01.xls   |  STP Chair List  |  
 
-</details>
+**Note**: **Archive files as PDF/A when possible**. To ensure the long-term readability and accessibility of engineering documents, storing them as PDF/A is recommended. This format helps preserve the document's integrity and authenticity over time by embedding all necessary information within the PDF/A file.  In Microsoft Office Apps, select "Save / Save as Adobe PDF / Options," Under "PDF Options," Check "Create PDF/A," OK, Save.  
 
+</details>
 
 ***
 ## Glossary  
@@ -140,3 +152,5 @@ The Q: drive is a networked drive shared by ULSE and is mapped to a PC as "NBKST
 
 **Support**: This folder should contain any support materials that the team uses, such as contact information, troubleshooting guides, or knowledge base articles.   
 
+
+***
