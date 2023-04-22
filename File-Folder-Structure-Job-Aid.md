@@ -31,6 +31,19 @@ The **Q: Drive** acts as the central archive for published and finalized work pr
  * The Q: drive is a networked drive shared by ULSE and is mapped to a PC as "NBKSTD_SHARE(\\Usnbkd201p)(Q:))."    
  * The engineering team uses the Q: drive folder ":file_folder: Engineering Team."  Denoted as "Q:\Engineering Team."   
  * PDF/A is the preferred archive file type to ensure the long-term readability and accessibility of engineering documents. This format helps preserve the document's integrity and authenticity over time by embedding all necessary information within the PDF/A file.
+ * **Request Q: Drive Access** <details><summary>Expand Section for information needed for opening a new service desk ticket to request “Shared Folder/Directory Access.</summary>
+**The following is the information you need to open a new service desk ticket to request “Shared Folder/Directory Access.”**  
+    Server Name (Enter the Server Name) = USNBK201P  
+Level of Access = Read-Write  
+Folder/Subfolder Name = NBKSTD_Share  
+Business Reason = New employee in ULSE. I need to be able to access documents on the Standards drive.  
+Apply Request to Additional Users? = No  
+Is EUNCB Server = No  
+Information =   
+  **Do you want the shared drive to be auto-mapped? = Yes**  
+Please select the drive letter to which the shared drive should be auto-mapped = Q:  
+
+</details>   
 
 ***
 ***
