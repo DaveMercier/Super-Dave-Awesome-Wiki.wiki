@@ -1,6 +1,24 @@
 # Job Aid: File Naming Convention   
 
-## File Naming Convention for Collaboration, Posting, and Archiving   
+## Naming Files when Sharing Across the Organization and Externally
+### **Minimum:**   
+* At a minimum the file name is to include the name and version number without spaces.  
+  * **ProjectName_v1**.docx  
+
+### **Variations as Needed:**   
+* If the **author’s name** is not in the document.   
+  * ProjectName_v1_**JHD**.doc   
+* If the **date** is not in the document.   
+  * ProjectName_v1_**YYYY-MM-DD**.docx    
+* If the author’s **name and date** are not in the document.   
+  * ProjectName_v1_**JHD_YYYY-MM-DD**.docx   
+* If you anticipate **a lot of versions or revisions**.    
+  * ProjectName_**v09r02**_JHD_YYYY-MM-DD.pdf   
+* Monthly Reports can include the date at the beginning of the filename.    
+  * YYYY-MM-DD_TeamReport.docx
+  * YYYY-MM-DD_TeamPresentation.ppt
+
+****  
 
 Consistent file naming is important for the engineering team because it helps with collaboration, posting, and archiving of files. When files are named consistently, it is easier for team members to find the files they need and understand what they contain. This can save time and frustration, and it can also help to ensure that files are not lost or misfiled.   
 
@@ -16,29 +34,18 @@ This job aid provides a consistent file naming convention for the engineering te
 
 The following is considered best practice for naming files within the engineering team. Using a consistent naming convention will make finding files easier for team members.  
 
-> **_Example_: MyFileName_v1r3_CDM_2023-04-17.docx**  
-
+### Minimum File Name
   * **Subject**: Use a short, descriptive subject line that accurately reflects the file's content.  
   * **Version Number**: Include a version number in the file name. This will help you keep track of which version is the most recent. How often the version number changes is left up to the author. This approach provides information on the document's chronological order and its stage of development. 
-  * **Revision Number**: When tracking small document changes is needed, it is advisable to use revision numbering in the "v1r3" format rather than "v1.3". This format offers greater precision and simplifies change tracking over time. It is also essential to avoid using periods (.) in file names to prevent potential incompatibilities with certain file systems.
-  * **Authors Initials**: If others in the team are working on similar projects, adding the author's initials in the filename can be helpful. Typically the initials are added at the end of the file name before the date. This convention helps to keep files organized by grouping files with the same author initials and maintaining alphabetical order based on the rest of the filename.   
-  * **Date**: Use the full date in the format YYYY-MM-DD or YYYYMMDD. This will help you keep files organized chronologically when sorting multiyear file names.  
-    * The date is typically included at the beginning of a file name for monthly meetings. This helps to keep files grouped together for each meeting date. For example, all of April 4, 2023, monthly meeting files could be stored in a folder named 2023-04-04 monthly-meeting.  
-    * For published documents, the date is typically included at the end of the file name. This helps to identify the document's publication date and keep track of changes over time. For example, a file named MyFileName_v1r0_JHD_2023-04-04.pdf would be a published document that was created by John Doe on April 4, 2023.  
 
+### Variations as Needed
+  * **Authors Initials**: If others in the team are working on similar projects, adding the author's initials in the filename can be helpful. Typically the initials are added at the end of the file name before the date. This convention helps to keep files organized by grouping files with the same author initials and maintaining alphabetical order based on the rest of the filename.   
+  * **Date**: Use the full date in ISO 8601 format YYYY-MM-DD or YYYYMMDD. This will help you keep files organized chronologically when sorting multiyear file names.  
+    * The date is typically included at the beginning of a file name for monthly meetings. This helps to keep files grouped together for each meeting date. For example, all of April 4, 2023, monthly meeting files could be stored in a folder named 2023-04-04 monthly-meeting.  
+    * For published documents, the date is typically included at the end of the file name. This helps to identify the document's publication date and keep track of changes over time. For example, a file named MyFileName_JHD_2023-04-04.pdf would be a published document that was created by John Doe on April 4, 2023.  
+  * **Revision Number**: When tracking small document changes is needed, it is advisable to use revision numbering in the "v1r3" format rather than "v1.3". This format offers greater precision and simplifies change tracking over time. It is also essential to avoid using periods (.) in file names to prevent potential incompatibilities with certain file systems.
   * **File Type:**: The file type is typically automatically added by the software/app used to create the file. In the example, ".docx" denotes a Microsoft Word file.    
   * **Underscores/Spaces**: When naming files, individual team members are free to use underscores or spaces, whichever they prefer. However, it is best to use underscores for consistency when posting, publishing, or archiving files. This is because spaces are represented as "%20" in SharePoint URLs, making them difficult to read. For example, the file name "My File Name.txt" would appear as "My%20File%20Name.txt" in a URL.      
-
-**Examples**: 
- 
-**Working Document:**  
- * **MyFileName.docx** - This format is used when sharing a document with team members and is only renamed once published eliminating the need to re-share renamed document with team members.
- 
-**Manual Backups of Working Documents:** 
-  * **MyFileName_v0r2_2023-02-02.docx** - OneDrive saves incremental file versions while editing. Use this format if you would like to save your own backup versions. This version uses the same format as the published document.
-  
-**Published Document:** 
- * **MyFileName_v1r0_2023-04-04.pdf** - The name for a final report should denote a clear subject, the version, and the date published. Note that the working file, such as Word (docx) used to create the pdf, should have the same name. The filename subject may be changed from the working document if needed.
  
 ## Conclusion  
 
@@ -54,19 +61,5 @@ Here are some additional tips for naming files:
 * **Use relevant file names.** The file name should accurately reflect the content of the file. This will help team members find the files they need quickly and easily.  
 * **Use accurate file names.** Ensure the file name is up-to-date and reflects the current content of the file. This will help ensure that team members are using the most recent version of a file. The final published version will often have a new "more" accurate file name than the working copy file name.   
 * **Name Revision when editing a team member's file.** If the file is a "non-shared" file, add your initials to the end of the file name to differentiate it from the sent file. This will help prevent confusion and ensure that everyone is working on the same file version.  For example, 
-project_report_v1_r2_jdoe.pdf indicates that this is the second revision of a PDF report for a project named "project" that was edited by John Doe.  
+project_report_v1_jdoe.pdf indicates that this is the second revision of a PDF report for a project named "project" that was edited by John Doe.  
 
-### Examples of Good File Names
-
-* Project_X_ Proposal_2023-02-25.docx   
-* BudgetReport_Q1_2023.xlsx   
-* MeetingNotes_CDM_2023-03-01.pdf   
-* ABC_Project_v1r2_2023-04-01.pdf 
-
-### Examples of Bad File Names  
-
-* Report.docx
-* Budget.xlsx
-* Meeting Notes.pdf  
-
-These "bad" file names are not very helpful because they are not specific or descriptive. It would be difficult to know what these files contain without opening them.
