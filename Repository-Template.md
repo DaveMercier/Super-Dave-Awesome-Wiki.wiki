@@ -1,6 +1,6 @@
-**_Knowledge Repository Template - Job Aid_**
+**_Template - New Pages_**
 ***
-# Repository Template  
+# Template  
 This is a template for use in creating a new page in the Repository.  The first section should contain the following information. 
 
 1. **Download**: Provide what specific material is intended for download on the Repository page.
